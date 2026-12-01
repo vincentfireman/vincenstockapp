@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-11-28 03:05",
+  "updated_at": "2026-12-01 09:43",
   "stocks": {
     "NVDA": {
-      "price": 150.49,
-      "change_pct": 0.7971,
-      "prev_close": 149.3,
-      "pe_ttm": 15.9029,
+      "price": 152.55,
+      "change_pct": 1.3689,
+      "prev_close": 150.49,
+      "pe_ttm": 16.0297,
       "week52_high": 243.37,
       "week52_low": 124.5,
-      "easy_explanation": "오늘 전일 대비 0.80% 올랐어요. PER은 15.9배로, 회사가 1년에 버는 돈의 16배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 22% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 1.37% 올랐어요. PER은 16.0배로, 회사가 1년에 버는 돈의 16배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 24% 지점에 있어요.",
       "news": [
         {
-          "headline": "Nvidia Stock Is Still Down 38% From Its Peak Despite Jensen Huang's Return. History Suggests a $10,000 Investment Today Will Be Worth This Much by Year-End 2027.",
-          "summary": "Nvidia's accelerating earnings growth and historically cheap valuation could help investors double their money by the end of 2027.",
+          "headline": "Zacks Investment Ideas feature highlights: Nvidia",
+          "summary": "NVDA faces intense Washington scrutiny over China chip exports and governance, but record revenue, soaring earnings and strong guidance keep its growth story in focus.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=e07d3a43315060afd5e0d3bc3c2192d50d0b4a848235681d146e184299fe362c"
+          "url": "https://finnhub.io/api/news?id=f2a88cea0883b31160fdd3134ee909c92da196d408933174b59af3d8411241bb"
         },
         {
-          "headline": "3 Reasons I Might Buy More Nvidia in December",
-          "summary": "The stock is down nearly 30% over the past month, even as its fundamentals have only improved.",
+          "headline": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now",
+          "summary": "Morgan Stanley just named a new top pick in chip stocks.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=0b2acc6a0bdaa0b905568d1dac4ab17287e47a473d5507b373e52c81b41d24a4"
+          "url": "https://finnhub.io/api/news?id=ce09f8ea415136014b3fd441bea5ec2c0014fce86c49c44a648044744e6cd34b"
         },
         {
-          "headline": "Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip",
-          "summary": "Key TakeawaysSemiAnalysis found that Nvidia’s Vera Rubin NVL72 rack delivers 2x to 6. 5x the tokens per dollar of total cost of its GB300 NVL72 rack.",
+          "headline": "NVDA Stock Faces A $150 Test, Analyst Warns — Here Are The Key Levels To Watch As Jensen Huang Heads To Congress",
+          "summary": "Strategist Jay Woods sees $150 as the test for the rally and $125 as the recent floor.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=e299fe88567a7a659bfd5f2a6daa4f621b9279aa134e42209b2c5a991d644c68"
+          "url": "https://finnhub.io/api/news?id=f448732e3cf1b9e0c73f8bba41d6a0195e60466e8daf85b20fd69d2a170e4e5f"
         },
         {
-          "headline": "Nvidia chips on sale for $3M in China — as Jensen Huang scandal and US crackdown chokes supply",
-          "summary": "Chinese videos are advertising banned Nvidia chips for sale at $3 million apiece, more than five times the US price. Prices have spiked amid a crackdown by both Washington and...",
+          "headline": "Did Nvidia’s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath",
+          "summary": "Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang is set to face congressional questioning under oath on Tuesday as lawmakers investigate whether the company’s advanced AI chips reached China despite U.S. export restrictions. Jensen Huang to Face Congress Under Oath Huang will participate in a closed-door, transcribed interview at 9 a.m. ET with the chairman and ranking member of the House Foreign Affairs Committee and the House Select Committee on China, according to a committee announcement Monday.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=9491a22c2c534687927467547dd49c6da73fb76a5db30c33ecbe952c7dfe37d1"
+          "url": "https://finnhub.io/api/news?id=8d4b86e43da89d4ac3b0900550cdaa8e2f4c8b62b5866f514427850ecc324edd"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Nvidia Stock Is Still Down 38% From Its Peak Despite Jensen Huang's Return. History Suggests a $10,000 Investment Today Will Be Worth This Much by Year-End 2027. / 3 Reasons I Might Buy More Nvidia in December / Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip / Nvidia chips on sale for $3M in China — as Jensen Huang scandal and US crackdown chokes supply",
+      "news_summary": "최근 뉴스 헤드라인: Zacks Investment Ideas feature highlights: Nvidia / Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now / NVDA Stock Faces A $150 Test, Analyst Warns — Here Are The Key Levels To Watch As Jensen Huang Heads To Congress / Did Nvidia’s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath",
       "recommendation": {
         "symbol": "NVDA",
         "period": "2026-11-01",
@@ -47,40 +47,40 @@
       }
     },
     "INTC": {
-      "price": 57.4,
-      "change_pct": 5.3791,
-      "prev_close": 54.47,
+      "price": 59.2,
+      "change_pct": 3.1359,
+      "prev_close": 57.4,
       "pe_ttm": null,
       "week52_high": 142.35,
-      "week52_low": 34.68,
-      "easy_explanation": "오늘 전일 대비 5.38% 올랐어요. 최근 1년 최저가~최고가 구간에서 21% 지점에 있어요.",
+      "week52_low": 34.95,
+      "easy_explanation": "오늘 전일 대비 3.14% 올랐어요. 최근 1년 최저가~최고가 구간에서 23% 지점에 있어요.",
       "news": [
         {
-          "headline": "Intel Stocks Climb 2.86% as Court Filings Detail Washington's 10% Stake Push",
-          "summary": "Documents in a Delaware shareholder suit show Commerce told Intel its equity deal was not a negotiation; a hearing is set for December 10.",
+          "headline": "Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds",
+          "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Intel Corporation (INTC) ranks #7. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall Street fully […]",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=ae2516a501fc74ded5264cd4ab5c2af163def89e4dcebcd7b3280c453ae1eade"
+          "url": "https://finnhub.io/api/news?id=ba105a843b4365b41497e2298f72034d5f380ba59abee115b8a9a2cc638b6950"
         },
         {
-          "headline": "No Threat to TSMC Before 2028: Intel’s Foundry Gap Is Still Huge",
-          "summary": "Intel just posted its best data center growth in 15 years, yet its foundry still bleeds cash while TSMC says AI demand outruns supply. One missing signature from a big customer could change the story, and Intel has promised to deliver soon.",
+          "headline": "Billionaire George Soros’ Fund Grew Its Intel Stake 2,730% to $340 Million, Making It the Top Holding",
+          "summary": "Soros Fund Management made a huge quarter-end bet on a chipmaker in turnaround, then the stock tumbled. Before you copy a billionaire's top pick with your retirement money, check what the filing leaves out.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=17aad9b017356426b964aeb13f02e64d5805b7eaf2162799882f70e2026c0f20"
+          "url": "https://finnhub.io/api/news?id=eba7b821353a990c09e1ef2c1f3eace6f631c3df8c9aa7f83461ad6d7012cb8f"
         },
         {
-          "headline": "AMD Rises 4% Despite Erste Group Downgrade on Valuation; Marvell Climbs 6%, Intel Gains 5%",
-          "summary": "Advanced Micro Devices (NASDAQ:AMD) is joining the chip-stock rebound despite a fresh valuation downgrade from Erste Group. AMD stock is at $423.96 in morning trading, up 4%. The gain follows a steep slide, with the stock down 20% over the past month as worries about AI spending and financing costs weighed on the sector. Erste […]",
+          "headline": "How Risky Is Intel Stock If The Market Turns?",
+          "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=b8392aee7e2e4448b0edf4de718af44418cb42f545cc522599cc0da0c6bb833c"
+          "url": "https://finnhub.io/api/news?id=027e2f49728097f4c8b1c68b36bc96a366026032a04cb86fa18a32a37de813ea"
         },
         {
-          "headline": "How Much More Could You Lose In Intel Stock?",
-          "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
+          "headline": "The INTW 2X Intel ETF Just Gained 26% in a Week. Could the Bulls Double Their Money With This Leveraged INTC Fund?",
+          "summary": "Intel stock is rallying, yet the leveraged fund tied to it has been bleeding for a month. A daily reset quietly changes the math on doubling your money, and the bulls may be reading the wrong scoreboard.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=0f332bdc892350be850485d505a1f73fccdb3f15622b71d7ba6aac380a4fe86b"
+          "url": "https://finnhub.io/api/news?id=0c64c6ed1b26da14aa9e2e9d797b79b3194e2bf9f7ab7112d28614407ced969f"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Intel Stocks Climb 2.86% as Court Filings Detail Washington's 10% Stake Push / No Threat to TSMC Before 2028: Intel’s Foundry Gap Is Still Huge / AMD Rises 4% Despite Erste Group Downgrade on Valuation; Marvell Climbs 6%, Intel Gains 5% / How Much More Could You Lose In Intel Stock?",
+      "news_summary": "최근 뉴스 헤드라인: Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds / Billionaire George Soros’ Fund Grew Its Intel Stake 2,730% to $340 Million, Making It the Top Holding / How Risky Is Intel Stock If The Market Turns? / The INTW 2X Intel ETF Just Gained 26% in a Week. Could the Bulls Double Their Money With This Leveraged INTC Fund?",
       "recommendation": {
         "symbol": "INTC",
         "period": "2026-11-01",
