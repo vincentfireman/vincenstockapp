@@ -1,92 +1,92 @@
 {
-  "updated_at": "2026-12-01 09:43",
+  "updated_at": "2026-12-02 16:34",
   "stocks": {
     "NVDA": {
-      "price": 152.55,
-      "change_pct": 1.3689,
-      "prev_close": 150.49,
-      "pe_ttm": 16.0297,
+      "price": 151.54,
+      "change_pct": -3.2744,
+      "prev_close": 156.67,
+      "pe_ttm": 16.2491,
       "week52_high": 243.37,
       "week52_low": 124.5,
-      "easy_explanation": "오늘 전일 대비 1.37% 올랐어요. PER은 16.0배로, 회사가 1년에 버는 돈의 16배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 24% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 3.27% 내렸어요. PER은 16.2배로, 회사가 1년에 버는 돈의 16배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 23% 지점에 있어요.",
       "news": [
         {
-          "headline": "Zacks Investment Ideas feature highlights: Nvidia",
-          "summary": "NVDA faces intense Washington scrutiny over China chip exports and governance, but record revenue, soaring earnings and strong guidance keep its growth story in focus.",
+          "headline": "What Nvidia's Jensen Huang can learn from Warren Buffett about succession planning",
+          "summary": "Yahoo Finance Executive Editor Brian Sozzi explores the very different approaches that legendary investor and founder of Berkshire Hathaway (BRK-B, BRK-A) Warren Buffett and Nvidia (NVDA) CEO Jensen Huang have taken to succession planning.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=f2a88cea0883b31160fdd3134ee909c92da196d408933174b59af3d8411241bb"
+          "url": "https://finnhub.io/api/news?id=c695a2ac283113d0d012f137d98b189ba27224b2125383d07f902d0436f16274"
         },
         {
-          "headline": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now",
-          "summary": "Morgan Stanley just named a new top pick in chip stocks.",
+          "headline": "Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines",
+          "summary": "Key TakeawaysIntel fell 5% as chip stocks retreated on reports that prosecutors subpoenaed Nvidia in China export-control probes. Intel’s own news is a shortage: demand for its server chips will outrun supply even after it more than doubles capacity in 2027.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=ce09f8ea415136014b3fd441bea5ec2c0014fce86c49c44a648044744e6cd34b"
+          "url": "https://finnhub.io/api/news?id=f11dad0329dc8d0c023110b4130e44848bad9be39b9612cdc2cb2b622af02fc4"
         },
         {
-          "headline": "NVDA Stock Faces A $150 Test, Analyst Warns — Here Are The Key Levels To Watch As Jensen Huang Heads To Congress",
-          "summary": "Strategist Jay Woods sees $150 as the test for the rally and $125 as the recent floor.",
+          "headline": "Cerebras Stock Jumps 17% on an Nvidia Deal, but It’s Still Far Below Its $185 IPO Price",
+          "summary": "Nvidia just handed its challenger a public endorsement, and traders sent Cerebras soaring. But the deal has no dollar figures, and this stock has erased similar spikes before. Who really wins when a rival joins your platform?",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=f448732e3cf1b9e0c73f8bba41d6a0195e60466e8daf85b20fd69d2a170e4e5f"
+          "url": "https://finnhub.io/api/news?id=8312c74ade407d30d4deb0d64c9408930b743c18de3269bab5bd1f699f8927d2"
         },
         {
-          "headline": "Did Nvidia’s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath",
-          "summary": "Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang is set to face congressional questioning under oath on Tuesday as lawmakers investigate whether the company’s advanced AI chips reached China despite U.S. export restrictions. Jensen Huang to Face Congress Under Oath Huang will participate in a closed-door, transcribed interview at 9 a.m. ET with the chairman and ranking member of the House Foreign Affairs Committee and the House Select Committee on China, according to a committee announcement Monday.",
+          "headline": "Nvidia Falls After CEO's Marathon Interview With Lawmakers",
+          "summary": "Nvidia stock fell a day after Chief Executive Jensen Huang's marathon interview with lawmakers in Washington D.C.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=8d4b86e43da89d4ac3b0900550cdaa8e2f4c8b62b5866f514427850ecc324edd"
+          "url": "https://finnhub.io/api/news?id=49ac0ee3dd2271cef528eda2dad1bfb969828a5cbefbda849ce3e3965259d0fa"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Zacks Investment Ideas feature highlights: Nvidia / Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now / NVDA Stock Faces A $150 Test, Analyst Warns — Here Are The Key Levels To Watch As Jensen Huang Heads To Congress / Did Nvidia’s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath",
+      "news_summary": "최근 뉴스 헤드라인: What Nvidia's Jensen Huang can learn from Warren Buffett about succession planning / Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines / Cerebras Stock Jumps 17% on an Nvidia Deal, but It’s Still Far Below Its $185 IPO Price / Nvidia Falls After CEO's Marathon Interview With Lawmakers",
       "recommendation": {
         "symbol": "NVDA",
-        "period": "2026-11-01",
-        "strongBuy": 25,
-        "buy": 41,
-        "hold": 2,
+        "period": "2026-12-01",
+        "strongBuy": 21,
+        "buy": 37,
+        "hold": 11,
         "sell": 1,
-        "strongSell": 0
+        "strongSell": 1
       }
     },
     "INTC": {
-      "price": 59.2,
-      "change_pct": 3.1359,
-      "prev_close": 57.4,
+      "price": 59.68,
+      "change_pct": -4.5731,
+      "prev_close": 62.54,
       "pe_ttm": null,
       "week52_high": 142.35,
       "week52_low": 34.95,
-      "easy_explanation": "오늘 전일 대비 3.14% 올랐어요. 최근 1년 최저가~최고가 구간에서 23% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 4.57% 내렸어요. 최근 1년 최저가~최고가 구간에서 23% 지점에 있어요.",
       "news": [
         {
-          "headline": "Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds",
-          "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Intel Corporation (INTC) ranks #7. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall Street fully […]",
+          "headline": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",
+          "summary": "Tesla has held talks with Intel about making its AI chips if Terafab, Tesla's joint chipmaking project with SpaceX, falls behind schedule, The Information reported. r",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=ba105a843b4365b41497e2298f72034d5f380ba59abee115b8a9a2cc638b6950"
+          "url": "https://finnhub.io/api/news?id=baf982175245c346a26fe8dc1930a0c67065e925bf82510327c26a6458bc24f3"
         },
         {
-          "headline": "Billionaire George Soros’ Fund Grew Its Intel Stake 2,730% to $340 Million, Making It the Top Holding",
-          "summary": "Soros Fund Management made a huge quarter-end bet on a chipmaker in turnaround, then the stock tumbled. Before you copy a billionaire's top pick with your retirement money, check what the filing leaves out.",
+          "headline": "Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines",
+          "summary": "Key TakeawaysIntel fell 5% as chip stocks retreated on reports that prosecutors subpoenaed Nvidia in China export-control probes. Intel’s own news is a shortage: demand for its server chips will outrun supply even after it more than doubles capacity in 2027.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=eba7b821353a990c09e1ef2c1f3eace6f631c3df8c9aa7f83461ad6d7012cb8f"
+          "url": "https://finnhub.io/api/news?id=f11dad0329dc8d0c023110b4130e44848bad9be39b9612cdc2cb2b622af02fc4"
         },
         {
-          "headline": "How Risky Is Intel Stock If The Market Turns?",
-          "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+          "headline": "NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips",
+          "summary": "Federal prosecutors want NVIDIA's help tracing chips that may have slipped into China, and Jensen Huang faces Senate questions this week. Meanwhile, Intel and AMD executives sounded oddly bullish, so why did their shares slide too?",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=027e2f49728097f4c8b1c68b36bc96a366026032a04cb86fa18a32a37de813ea"
+          "url": "https://finnhub.io/api/news?id=5d77f0c16a0cfb03db6762d6805819dbfa7b16ae580d6d06d1c83f3d1f332e7b"
         },
         {
-          "headline": "The INTW 2X Intel ETF Just Gained 26% in a Week. Could the Bulls Double Their Money With This Leveraged INTC Fund?",
-          "summary": "Intel stock is rallying, yet the leveraged fund tied to it has been bleeding for a month. A daily reset quietly changes the math on doubling your money, and the bulls may be reading the wrong scoreboard.",
+          "headline": "Intel gains potential Tesla chipmaking business as Musk’s Terafab hits delays",
+          "summary": "Investing.com -- Intel (NASDAQ: INTC) could secure additional foundry business from Tesla as Elon Musk’s ambitious Terafab semiconductor project encounters delays, with the electric vehicle maker reportedly holding discussions with Intel about manufacturing its AI chips if its own production plans fall behind schedule, according to The Information.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=0c64c6ed1b26da14aa9e2e9d797b79b3194e2bf9f7ab7112d28614407ced969f"
+          "url": "https://finnhub.io/api/news?id=4c583ac6a289da500244b5df9b25db48f9e8d19343541ae4336ac643dd4bbfb6"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds / Billionaire George Soros’ Fund Grew Its Intel Stake 2,730% to $340 Million, Making It the Top Holding / How Risky Is Intel Stock If The Market Turns? / The INTW 2X Intel ETF Just Gained 26% in a Week. Could the Bulls Double Their Money With This Leveraged INTC Fund?",
+      "news_summary": "최근 뉴스 헤드라인: Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says / Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines / NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips / Intel gains potential Tesla chipmaking business as Musk’s Terafab hits delays",
       "recommendation": {
         "symbol": "INTC",
-        "period": "2026-11-01",
+        "period": "2026-12-01",
         "strongBuy": 4,
-        "buy": 12,
-        "hold": 38,
+        "buy": 13,
+        "hold": 36,
         "sell": 1,
         "strongSell": 0
       }
