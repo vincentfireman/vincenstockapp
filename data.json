@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-02 16:34",
+  "updated_at": "2026-12-03 20:51",
   "stocks": {
     "NVDA": {
-      "price": 151.54,
-      "change_pct": -3.2744,
-      "prev_close": 156.67,
-      "pe_ttm": 16.2491,
+      "price": 150.15,
+      "change_pct": -1.0348,
+      "prev_close": 151.72,
+      "pe_ttm": 16.1607,
       "week52_high": 243.37,
       "week52_low": 124.5,
-      "easy_explanation": "오늘 전일 대비 3.27% 내렸어요. PER은 16.2배로, 회사가 1년에 버는 돈의 16배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 23% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 1.03% 내렸어요. PER은 16.2배로, 회사가 1년에 버는 돈의 16배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 22% 지점에 있어요.",
       "news": [
         {
-          "headline": "What Nvidia's Jensen Huang can learn from Warren Buffett about succession planning",
-          "summary": "Yahoo Finance Executive Editor Brian Sozzi explores the very different approaches that legendary investor and founder of Berkshire Hathaway (BRK-B, BRK-A) Warren Buffett and Nvidia (NVDA) CEO Jensen Huang have taken to succession planning.",
+          "headline": "Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA",
+          "summary": "Rockwell Automation, Inc. (NYSE: ROK), the world's largest company dedicated to industrial automation and digital transformation, today announced a new integration with NVIDIA showing how manufacturers can use artificial intelligence (AI) agents to support industrial automation while keeping sensitive plant data and proprietary code on site.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c695a2ac283113d0d012f137d98b189ba27224b2125383d07f902d0436f16274"
+          "url": "https://finnhub.io/api/news?id=2d658db0b9fd28a6d6b805946f90aa571051897ddfb59d59d86c094829a0272f"
         },
         {
-          "headline": "Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines",
-          "summary": "Key TakeawaysIntel fell 5% as chip stocks retreated on reports that prosecutors subpoenaed Nvidia in China export-control probes. Intel’s own news is a shortage: demand for its server chips will outrun supply even after it more than doubles capacity in 2027.",
+          "headline": "Senate Hearing Reveals Huang and Nvidia Were Cavalier With Security",
+          "summary": "In his Senate hearing, Nvidia CEO Jensen Huang acknowledged having held a security clearance, though he wasn’t sure if it was still active.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=f11dad0329dc8d0c023110b4130e44848bad9be39b9612cdc2cb2b622af02fc4"
+          "url": "https://finnhub.io/api/news?id=4459f4d9e08c78259a34cb899d4b34e90408457a43cb19cdc4e6080435bbb723"
         },
         {
-          "headline": "Cerebras Stock Jumps 17% on an Nvidia Deal, but It’s Still Far Below Its $185 IPO Price",
-          "summary": "Nvidia just handed its challenger a public endorsement, and traders sent Cerebras soaring. But the deal has no dollar figures, and this stock has erased similar spikes before. Who really wins when a rival joins your platform?",
+          "headline": "Update: Nvidia CEO Jensen Huang Tells Senate Committee Alice Huang Affair Continued Despite US Megaspeed Probe, No-Sell Designation",
+          "summary": "(Updates with additional details in the last two paragraphs.) Nvidia (NVDA) Chief Executive Jense",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=8312c74ade407d30d4deb0d64c9408930b743c18de3269bab5bd1f699f8927d2"
+          "url": "https://finnhub.io/api/news?id=553806f00c52caacffb9446fd0bb50a638c07eb6bc802927aaab58f1907fe1d6"
         },
         {
-          "headline": "Nvidia Falls After CEO's Marathon Interview With Lawmakers",
-          "summary": "Nvidia stock fell a day after Chief Executive Jensen Huang's marathon interview with lawmakers in Washington D.C.",
+          "headline": "Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony",
+          "summary": "Nvidia CEO Jensen Huang faced sharp questions from members of the Senate Banking Committee Thursday.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=49ac0ee3dd2271cef528eda2dad1bfb969828a5cbefbda849ce3e3965259d0fa"
+          "url": "https://finnhub.io/api/news?id=0614f3d32ea0fbf2708d399f9c1eb35fb74db41c8918c8be6a8c2450e806803f"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: What Nvidia's Jensen Huang can learn from Warren Buffett about succession planning / Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines / Cerebras Stock Jumps 17% on an Nvidia Deal, but It’s Still Far Below Its $185 IPO Price / Nvidia Falls After CEO's Marathon Interview With Lawmakers",
+      "news_summary": "최근 뉴스 헤드라인: Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA / Senate Hearing Reveals Huang and Nvidia Were Cavalier With Security / Update: Nvidia CEO Jensen Huang Tells Senate Committee Alice Huang Affair Continued Despite US Megaspeed Probe, No-Sell Designation / Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony",
       "recommendation": {
         "symbol": "NVDA",
         "period": "2026-12-01",
@@ -47,40 +47,40 @@
       }
     },
     "INTC": {
-      "price": 59.68,
-      "change_pct": -4.5731,
-      "prev_close": 62.54,
+      "price": 62.4,
+      "change_pct": 3.1405,
+      "prev_close": 60.5,
       "pe_ttm": null,
       "week52_high": 142.35,
       "week52_low": 34.95,
-      "easy_explanation": "오늘 전일 대비 4.57% 내렸어요. 최근 1년 최저가~최고가 구간에서 23% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 3.14% 올랐어요. 최근 1년 최저가~최고가 구간에서 26% 지점에 있어요.",
       "news": [
         {
-          "headline": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",
-          "summary": "Tesla has held talks with Intel about making its AI chips if Terafab, Tesla's joint chipmaking project with SpaceX, falls behind schedule, The Information reported. r",
+          "headline": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
+          "summary": "Chip traders are sorting the semiconductor group into winners and losers, and one AI giant is stuck under a Washington spotlight. Is this a lasting rotation, or just one morning of nervous selling before a Phoenix ceremony and a Fed meeting?",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=baf982175245c346a26fe8dc1930a0c67065e925bf82510327c26a6458bc24f3"
+          "url": "https://finnhub.io/api/news?id=90b9c9cc4a8f9c377a99b7daacda00888fd269c41011f92300df1011aef7f7c3"
         },
         {
-          "headline": "Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines",
-          "summary": "Key TakeawaysIntel fell 5% as chip stocks retreated on reports that prosecutors subpoenaed Nvidia in China export-control probes. Intel’s own news is a shortage: demand for its server chips will outrun supply even after it more than doubles capacity in 2027.",
+          "headline": "Own Intel? Its Shortage Isn't Reaching The Cash Yet",
+          "summary": "If you own Intel, the company's message sounds like good news. Its finance chief said on the October 29 earnings call that he expects the chip industry to stay short of supply through 2027 and into 2028. A company that can't make enough of what it sells should earn more on each chip, but Intel's cash shows only a little of that so far. The stock fell about 3% on Wednesday, giving back part of Tuesday's jump, but the question that matters more than any one day is whether the shortage is turning i",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=f11dad0329dc8d0c023110b4130e44848bad9be39b9612cdc2cb2b622af02fc4"
+          "url": "https://finnhub.io/api/news?id=d8c4a867ab63a5208b67c980152dacece49f0089eb5952faf4d1fa7936fc9751"
         },
         {
-          "headline": "NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips",
-          "summary": "Federal prosecutors want NVIDIA's help tracing chips that may have slipped into China, and Jensen Huang faces Senate questions this week. Meanwhile, Intel and AMD executives sounded oddly bullish, so why did their shares slide too?",
+          "headline": "Where Did Intel Fall Behind Texas Instruments?",
+          "summary": "Two big chipmakers grew their sales at about the same pace over the last three years. Yet over five years, counting dividends, one stock returned about 69% and the other about 32%. The first is Texas Instruments (TXN), and the second is Intel (INTC). If you own Intel, where would you guess the gap came from: faster sales growth, bigger profits, or investors paying more.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=5d77f0c16a0cfb03db6762d6805819dbfa7b16ae580d6d06d1c83f3d1f332e7b"
+          "url": "https://finnhub.io/api/news?id=f6b2d594d529daa5ca61a2f92f2270c059b6b33bf4465ee51d9dcc4c29c0b1b6"
         },
         {
-          "headline": "Intel gains potential Tesla chipmaking business as Musk’s Terafab hits delays",
-          "summary": "Investing.com -- Intel (NASDAQ: INTC) could secure additional foundry business from Tesla as Elon Musk’s ambitious Terafab semiconductor project encounters delays, with the electric vehicle maker reportedly holding discussions with Intel about manufacturing its AI chips if its own production plans fall behind schedule, according to The Information.",
+          "headline": "Intel Stocks Fall 3.02% Despite Report of Tesla Chipmaking Talks",
+          "summary": "Tesla reportedly discussed building AI chips at Intel if Terafab slips, but no contract, volume or revenue has been disclosed.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=4c583ac6a289da500244b5df9b25db48f9e8d19343541ae4336ac643dd4bbfb6"
+          "url": "https://finnhub.io/api/news?id=0fb1d54ab78306306b4913f3535d073bcca959a0f8c2108032b4a8defa3dfb86"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says / Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines / NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips / Intel gains potential Tesla chipmaking business as Musk’s Terafab hits delays",
+      "news_summary": "최근 뉴스 헤드라인: AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing / Own Intel? Its Shortage Isn't Reaching The Cash Yet / Where Did Intel Fall Behind Texas Instruments? / Intel Stocks Fall 3.02% Despite Report of Tesla Chipmaking Talks",
       "recommendation": {
         "symbol": "INTC",
         "period": "2026-12-01",
