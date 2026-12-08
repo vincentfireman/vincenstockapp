@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-05 02:45",
+  "updated_at": "2026-12-08 06:58",
   "stocks": {
     "NVDA": {
-      "price": 138.81,
-      "change_pct": -7.8103,
-      "prev_close": 150.57,
-      "pe_ttm": 16.0382,
+      "price": 130.87,
+      "change_pct": -5.72,
+      "prev_close": 138.81,
+      "pe_ttm": 14.7856,
       "week52_high": 243.37,
       "week52_low": 124.5,
-      "easy_explanation": "오늘 전일 대비 7.81% 내렸어요. PER은 16.0배로, 회사가 1년에 버는 돈의 16배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 12% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 5.72% 내렸어요. PER은 14.8배로, 회사가 1년에 버는 돈의 15배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 5% 지점에 있어요.",
       "news": [
         {
-          "headline": "Nvidia delays quarterly report over Huang’s affair",
-          "summary": "Nvidia has delayed filing its quarterly report over the investigation into Jensen Huang’s affair with a senior executive.",
+          "headline": "Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit",
+          "summary": "Nvidia sought more time for its quarterly filings last week, citing material weaknesses in its internal control over financial reporting.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=dafcfc045137d73bc3e110eb67c1afc1462f24ee31897e5a2f3703a52656406a"
+          "url": "https://finnhub.io/api/news?id=ce9caffb21b66687c3e325305938484a477a26001f356d706ced31f8ad499573"
         },
         {
-          "headline": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
-          "summary": "Nvidia said in a filing with the SEC that it is still investigating whether Jensen Huang's affair with Alice Huang violated U.S. laws or company policies.",
+          "headline": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
+          "summary": "HONG KONG (AP) — Asian shares were mostly higher Tuesday after stocks fell on Wall Street as Nvidia and other artificial intelligence stocks dragged benchmarks lower. futures climbed and oil prices fell.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=ba6f4af217d9bb919da870490f140ab4ef74a22e7c8f1585e489b6bd07e48c46"
+          "url": "https://finnhub.io/api/news?id=27627e554a36b93c20026ddc445b147f6f4e9015475f1e21f84ac6f068cfaf10"
         },
         {
-          "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-          "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+          "headline": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
+          "summary": "AMD stock faces China questions, but analysts say its export control risk looks far narrower than Nvidia's.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=aa8f6a552be031bfbaa26ada48304326002be81a05d74c85203e55152f46cd1a"
+          "url": "https://finnhub.io/api/news?id=a55f22259a4751c035c54575ed91875531d6454452ab1a38d9a635b107c7a168"
         },
         {
-          "headline": "NVDA Stock Drops After-Hours: Nvidia’s Jensen Huang On Another Capitol Hill Hot Seat Next Week",
-          "summary": "Nvidia CEO Jensen Huang is scheduled to attend a closed-door classified House Intelligence Committee session on December 10.",
+          "headline": "Nvidia Board Sued Over Jensen Huang’s Return as Investor Says CEO’s ‘Word Is Now in Question’",
+          "summary": "An investor in Nvidia Corp. (NASDAQ:NVDA) has sued the chipmaker’s board over its decision to reinstate CEO Jensen Huang, questioning a $290 billion stock repurchase authorization amid allegations that the executive concealed his affair with a former technology executive. Shareholder Challenges Huang’s Reinstatement as CEO Rob Jennis, acting as trustee of The Jennis Trust, filed the lawsuit in Delaware’s Court of Chancery last Friday, Bloomberg reported on Monday. Jennis alleges that directors b",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=2778508ad43a85992c85ada42c8bc8f94766f5d4c219583ddfc271107da6f8af"
+          "url": "https://finnhub.io/api/news?id=3b433901220f11ff044e8d8af83d924264959acc6722f0be6e8fa938a2dcc31d"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Nvidia delays quarterly report over Huang’s affair / Nvidia delays SEC quarterly report as it probes Huang's affairs / In new SEC filing, Nvidia faults its own bosses as Huang probe continues / NVDA Stock Drops After-Hours: Nvidia’s Jensen Huang On Another Capitol Hill Hot Seat Next Week",
+      "news_summary": "최근 뉴스 헤드라인: Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit / Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower / Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No / Nvidia Board Sued Over Jensen Huang’s Return as Investor Says CEO’s ‘Word Is Now in Question’",
       "recommendation": {
         "symbol": "NVDA",
         "period": "2026-12-01",
@@ -47,40 +47,40 @@
       }
     },
     "INTC": {
-      "price": 58.51,
-      "change_pct": -7.2154,
-      "prev_close": 63.06,
+      "price": 55.64,
+      "change_pct": -4.9051,
+      "prev_close": 58.51,
       "pe_ttm": null,
       "week52_high": 142.35,
       "week52_low": 34.95,
-      "easy_explanation": "오늘 전일 대비 7.22% 내렸어요. 최근 1년 최저가~최고가 구간에서 22% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 4.91% 내렸어요. 최근 1년 최저가~최고가 구간에서 19% 지점에 있어요.",
       "news": [
         {
-          "headline": "Why Intel (INTC) Dipped More Than Broader Market Today",
-          "summary": "In the latest trading session, Intel (INTC) closed at $58.83, marking a -6.72% move from the previous day.",
+          "headline": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy?",
+          "summary": "Intel shares briefly topped their 2000 dot-com bubble high in June before tumbling back to earth this autumn. Find out whether or not the chip veteran's 2028 manufacturing turnaround makes today's lower valuation a buying opportunity.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=41b16287c5462812345466b30b1c68c63514056a4d3c9e18b4a1f0ea0fc341fc"
+          "url": "https://finnhub.io/api/news?id=508b3e01f1d2f5d36e8da1da588ac1144cca3e830eca98c6dc1d05a1e214eb36"
         },
         {
-          "headline": "Intel (INTC) Handed Nearly 10% Of Its Equity To The U.S. Government",
-          "summary": "Intel (NasdaqGS: INTC) reportedly agreed to transfer nearly 10% of its equity to the U.S. government for no cash consideration. A recently surfaced shareholder lawsuit alleges the handover followed direct political pressure during the Trump administration. The stock grant made the U.S. government Intel's largest single shareholder, raising questions over board independence and investor rights. The equity handover to the U.S. government is only one part of Intel's story. This broader review...",
+          "headline": "Intel Stocks Fall 5.32% as AI Selloff Outweighs 78% Data Center Growth",
+          "summary": "Intel extends Friday's 7.29% slide even as its data center and AI unit grew 78% last quarter.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=27f97844d9276d6323afa264a6e5286524804cf4b5098e862539400d89d91692"
+          "url": "https://finnhub.io/api/news?id=3b40475dc6a271fac7a4c4df5899efa8fdcb265d8cbd4db070fbe38d3e119523"
         },
         {
-          "headline": "Intel Stocks Slide 6.39% as Chip Rout Meets a Stretched Valuation",
-          "summary": "Intel's turnaround is showing in results, but shares trade far above GuruFocus's value estimate as AI worries hit the sector.",
+          "headline": "Elon Musk quietly lines up Intel as Tesla's chip backup plan",
+          "summary": "Tesla’s in-house AI chip plans are slipping, with Intel reportedly stepping in. Mass production may still be 20 months away, based on current timelines.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=6ea3ee8d64593ead71a998700191892398c8d7193b4b34f3db24741e115b7ecd"
+          "url": "https://finnhub.io/api/news?id=13473c3a1a7d7dd6b0c51092726642365d419fcf80b0d5afa0621d202d890958"
         },
         {
-          "headline": "Why Nvidia, Oracle, Micron, Intel, AMD, and Broadcom All Getting Clobbered Today (And What It Means for Investors)",
-          "summary": "One report about one private company knocked billions off six public ones. Here's the thread that connects them, and why the damage isn't equal.",
+          "headline": "Ex-Intel CEO learned after resignation that leaders need 'time to reflect'",
+          "summary": "Brian Krzanich, the former CEO of Intel (INTC), joins Yahoo Finance Executive Editor Brian Sozzi to discuss how he grew as a leader after resigning from the top post over a relationship with a subordinate and the situation with Nvidia (NVDA) CEO Jensen Huang.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=b21c9baec2d94274b082c5644214e285cbad8da4649969a4ee1f46f0abef4644"
+          "url": "https://finnhub.io/api/news?id=108d952f02bfb3a97e9274ce4df471d00506f4ca92ba7334b3ec92bc0e48bc4c"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Why Intel (INTC) Dipped More Than Broader Market Today / Intel (INTC) Handed Nearly 10% Of Its Equity To The U.S. Government / Intel Stocks Slide 6.39% as Chip Rout Meets a Stretched Valuation / Why Nvidia, Oracle, Micron, Intel, AMD, and Broadcom All Getting Clobbered Today (And What It Means for Investors)",
+      "news_summary": "최근 뉴스 헤드라인: Intel Stock Is Up 48% This Year. Is It Too Late to Buy? / Intel Stocks Fall 5.32% as AI Selloff Outweighs 78% Data Center Growth / Elon Musk quietly lines up Intel as Tesla's chip backup plan / Ex-Intel CEO learned after resignation that leaders need 'time to reflect'",
       "recommendation": {
         "symbol": "INTC",
         "period": "2026-12-01",
