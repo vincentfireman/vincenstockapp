@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-09 05:19",
+  "updated_at": "2026-12-10 09:11",
   "stocks": {
     "NVDA": {
-      "price": 129.86,
-      "change_pct": -0.7718,
-      "prev_close": 130.87,
-      "pe_ttm": 13.9398,
+      "price": 132.82,
+      "change_pct": 2.2794,
+      "prev_close": 129.86,
+      "pe_ttm": 13.8322,
       "week52_high": 243.37,
       "week52_low": 124.5,
-      "easy_explanation": "오늘 전일 대비 0.77% 내렸어요. PER은 13.9배로, 회사가 1년에 버는 돈의 14배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 5% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 2.28% 올랐어요. PER은 13.8배로, 회사가 1년에 버는 돈의 14배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 7% 지점에 있어요.",
       "news": [
         {
-          "headline": "S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus",
-          "summary": "U.S. Department of Justice accused a man of working on behalf of Megaspeed International to divert Nvidia chips to China.",
+          "headline": "Michael Burry Names His Suspect In Nvidia’s Pay-Later Mystery — Gene Munster Calls The 10-Q A ‘Material Positive’",
+          "summary": "Gene Munster called the filing a “material positive” and cut his estimate of Nvidia sales potentially tied to chips diverted to China from 5%-10% to about 4%.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=d90b1bfaec0bc08a704da51661fad7c317c4f1fe6e12afb29cae007d1a788ae2"
+          "url": "https://finnhub.io/api/news?id=d26cf69ccc6124aaf1e26035f37b1c863337028097b155c4e3bbd962facaf350"
         },
         {
-          "headline": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus",
-          "summary": "Investing.com-- U.S. stock futures fell on Tuesday evening as a recovery in technology shares lost steam before the conclusion of a Federal Reserve meeting where the central bank is widely expected to hike interest rates.",
+          "headline": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
+          "summary": "Through its ARK Innovation ETF, the firm bought 206,421 XE shares worth roughly $1.6 million, marking a purchase in the nuclear firm for a second consecutive day.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=1ff68bce1390d83dfc7c2eaa27286a7cccbb53a28c3f0588ad914860c0ad1c1b"
+          "url": "https://finnhub.io/api/news?id=24dc7a740d2399b8abdef18d8a4b1d6b95bde21264cc6dee1cb2629b94624e96"
         },
         {
-          "headline": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
-          "summary": "A 320-stock fund sounds like a safe way to own all of tech, and its fee is only 0.09%. But the real price of VGT never shows up on a fee table, and retirees drawing income may feel it first.",
+          "headline": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
+          "summary": "Nvidia Micron and Alphabet have been highlighted in this Earnings Trends article.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c88babe05fb2c8559442dd254594c5f2462b15e6dd061c91ccb0f9379b798670"
+          "url": "https://finnhub.io/api/news?id=d42333d22f6eb75ce75d283747a2a2f2b3bd19d0f9f9beffc62f7e1e13501081"
         },
         {
-          "headline": "DOJ Case Increases Focus on What Nvidia Knew About ‘Beautiful Boss’",
-          "summary": "A freshly unsealed indictment by the US Justice Department is amplifying lawmakers’ concerns that Nvidia Corp.’s chips were being smuggled into China right under the noses of its senior leaders.",
+          "headline": "Billionaire Ray Dalio Trimmed Nvidia During the Sell-Off. Here's the AI Stock His Firm Bought Instead.",
+          "summary": "Billionaire Ray Dalio has spent all year warning that AI stocks are in a bubble, and his firm's latest filing shows him trimming Nvidia and loading up on a very different, already profitable AI stock instead.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=4f37790bf3f33cccdee3411eb06f164b82fbaff15270d2047e9b01e9df3d0a65"
+          "url": "https://finnhub.io/api/news?id=c3e26d19610592719236ab0806b38175bc306e8bf429c1911a33eccad61f6178"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus / U.S. stock futures dip with Fed rate hike, Nvidia filing in focus / Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia / DOJ Case Increases Focus on What Nvidia Knew About ‘Beautiful Boss’",
+      "news_summary": "최근 뉴스 헤드라인: Michael Burry Names His Suspect In Nvidia’s Pay-Later Mystery — Gene Munster Calls The 10-Q A ‘Material Positive’ / Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP / Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet / Billionaire Ray Dalio Trimmed Nvidia During the Sell-Off. Here's the AI Stock His Firm Bought Instead.",
       "recommendation": {
         "symbol": "NVDA",
         "period": "2026-12-01",
@@ -47,40 +47,40 @@
       }
     },
     "INTC": {
-      "price": 55.35,
-      "change_pct": -0.5212,
-      "prev_close": 55.64,
+      "price": 57.55,
+      "change_pct": 3.9747,
+      "prev_close": 55.35,
       "pe_ttm": null,
       "week52_high": 142.35,
       "week52_low": 34.95,
-      "easy_explanation": "오늘 전일 대비 0.52% 내렸어요. 최근 1년 최저가~최고가 구간에서 19% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 3.97% 올랐어요. 최근 1년 최저가~최고가 구간에서 21% 지점에 있어요.",
       "news": [
         {
-          "headline": "Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply",
-          "summary": "Intel (NASDAQ:INTC) expects its PC business to remain weak into 2027 while data center demand continues to outpace supply, an executive said during a discussion hosted by Wells Fargo. John Pitzer, Intel’s corporate vice president of global treasury and investor relations, said the company’s third-q",
+          "headline": "Intel Stock Has Been Cut in Half From a Record High for the 5th Time Since 1980. History Says How Long the Other 4 Comebacks Took.",
+          "summary": "The chipmaker made it back to a new high all four times, but one of those trips took almost 26 years.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=8219a12bec127beb1fd192621592495e07ed323411a3e335de2f1389c80a2f1d"
+          "url": "https://finnhub.io/api/news?id=c533d9659e99fb0b0a8b6c168db36a8f7cf00cca5fc77fd0f7f553a5314c4acd"
         },
         {
-          "headline": "What Is Intel (INTC) Bringing To Sovereign AI For Regulated Cloud Use?",
-          "summary": "Intel (NasdaqGS: INTC) announced a collaboration with Duality Technologies and Red Hat to support customer-controlled sovereign AI deployments. The partners are combining Intel confidential computing and trust services with Duality’s privacy solutions and Red Hat hybrid cloud software for regulated sectors. The architecture is designed so enterprises can keep sensitive AI data and models encrypted and controlled even on external infrastructure using environment verification and post-quantum...",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=ad99e76ba51687bacbcaf8ee9977dba1f41ffc7e650ec6f28598ad243de4ae0d"
+          "headline": "Intel Corporation (INTC) Presents at Barclays 24th Annual Global Technology Conference Transcript",
+          "summary": "Intel Corporation (INTC) Barclays 24th Annual Global Technology Conference December 9, 2026 3:50 PM ESTCompany ParticipantsDavid Zinsner - Executive VP, CFO...",
+          "source": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=20a6ff5c538adb25e96d76426d628bfd23e94e0f65ebcb4e8e228f09d8e52791"
         },
         {
-          "headline": "Intel Stocks Fall 4.90% in Chip Rout With No Company News Behind It",
-          "summary": "Intel has now fallen 11.8% across two sessions, extending a 44% three-month decline driven by PC weakness and manufacturing constraints.",
+          "headline": "Intel Sees AI CPU Demand Surge, but Supply Constraints Threaten 2027 Growth",
+          "summary": "Intel (NASDAQ:INTC) continues to see strong demand for data center CPUs tied to artificial intelligence, but depleted inventories and production constraints will limit its ability to meet orders in the first half of 2027, Chief Financial Officer David Zinsner said at the Barclays TMT Conference. Zi",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=8923b70dec4011de62413eec47592d44fdedf2c96a32c5e0f01b27e4ebf6adf6"
+          "url": "https://finnhub.io/api/news?id=eba15118ef1a9b7d7a04d95e77e06a09dd86d17318f48d6b2c1f9bcfd61fa729"
         },
         {
-          "headline": "A Trump Admin Stake in Nvidia Would Cost Far More Than Intel’s. But There Is a Cheaper Route",
-          "summary": "Key TakeawaysBuying a 9. 9% stake in Nvidia, the same slice Washington took in Intel, would cost more than $300 billion by Yahoo Finance’s math.",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c8d4109dbc6c16fece08d492f813ae621dbb54540f921253d104adc34d4c5011"
+          "headline": "Most Active S&P 500 Stocks Today: INTC, BAC and T Lead Volume",
+          "summary": "S&P 500 most active stocks today include INTC, BAC, T, F, SMCI, UBER, RKT, ORCL, CSCO and NFLX, with volume versus 50-day averages and price moves.",
+          "source": "ChartMill",
+          "url": "https://finnhub.io/api/news?id=be442ae1a0233555d23da9ef4891ac7d76067dd04cfc83f885082917b8a21c32"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply / What Is Intel (INTC) Bringing To Sovereign AI For Regulated Cloud Use? / Intel Stocks Fall 4.90% in Chip Rout With No Company News Behind It / A Trump Admin Stake in Nvidia Would Cost Far More Than Intel’s. But There Is a Cheaper Route",
+      "news_summary": "최근 뉴스 헤드라인: Intel Stock Has Been Cut in Half From a Record High for the 5th Time Since 1980. History Says How Long the Other 4 Comebacks Took. / Intel Corporation (INTC) Presents at Barclays 24th Annual Global Technology Conference Transcript / Intel Sees AI CPU Demand Surge, but Supply Constraints Threaten 2027 Growth / Most Active S&P 500 Stocks Today: INTC, BAC and T Lead Volume",
       "recommendation": {
         "symbol": "INTC",
         "period": "2026-12-01",
