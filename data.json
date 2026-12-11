@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-10 09:11",
+  "updated_at": "2026-12-11 10:46",
   "stocks": {
     "NVDA": {
-      "price": 132.82,
-      "change_pct": 2.2794,
-      "prev_close": 129.86,
-      "pe_ttm": 13.8322,
+      "price": 125.57,
+      "change_pct": -5.4585,
+      "prev_close": 132.82,
+      "pe_ttm": 14.1475,
       "week52_high": 243.37,
       "week52_low": 124.5,
-      "easy_explanation": "오늘 전일 대비 2.28% 올랐어요. PER은 13.8배로, 회사가 1년에 버는 돈의 14배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 7% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 5.46% 내렸어요. PER은 14.1배로, 회사가 1년에 버는 돈의 14배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 1% 지점에 있어요.",
       "news": [
         {
-          "headline": "Michael Burry Names His Suspect In Nvidia’s Pay-Later Mystery — Gene Munster Calls The 10-Q A ‘Material Positive’",
-          "summary": "Gene Munster called the filing a “material positive” and cut his estimate of Nvidia sales potentially tied to chips diverted to China from 5%-10% to about 4%.",
+          "headline": "Nvidia’s 10-Q Filing With No Retrospective Change, Strong Broadcom Report Soothed AI Investors This Week",
+          "summary": "Nvidia kept its previously reported figures intact, according to the 10-Q filed after a delay on Wednesday, providing some relief to investors.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=d26cf69ccc6124aaf1e26035f37b1c863337028097b155c4e3bbd962facaf350"
+          "url": "https://finnhub.io/api/news?id=c3867699613d499658284aee6bcd26d881d923fc1981240349dedf8766f776e3"
         },
         {
-          "headline": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
-          "summary": "Through its ARK Innovation ETF, the firm bought 206,421 XE shares worth roughly $1.6 million, marking a purchase in the nuclear firm for a second consecutive day.",
+          "headline": "How Risky Is Nvidia Stock Right Now?",
+          "summary": "One key risk just disappeared.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=24dc7a740d2399b8abdef18d8a4b1d6b95bde21264cc6dee1cb2629b94624e96"
+          "url": "https://finnhub.io/api/news?id=f65a319eac0a4e42455436e78ed2ad9ab8162f39f10755cb787155c4a74ec893"
         },
         {
-          "headline": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
-          "summary": "Nvidia Micron and Alphabet have been highlighted in this Earnings Trends article.",
+          "headline": "Nvidia Stock Faces Export Probe And AI Project Funding Risks",
+          "summary": "Nvidia recently filed a delayed 10-Q that disclosed material weaknesses in internal controls, multiple government investigations into export-control compliance, and potential fines related to chip shipments, while an Nvidia-backed partner, Nscale, paused a major AI data center project due to financing challenges. These disclosures show Nvidia is now exposed not only to regulatory and governance risk around export rules and leadership conduct, but also to funding strains at key neocloud...",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=d42333d22f6eb75ce75d283747a2a2f2b3bd19d0f9f9beffc62f7e1e13501081"
+          "url": "https://finnhub.io/api/news?id=b205de050c6dce9c94096a0c68021b4425b4ecddf40aa4b6fe0177311caf47c0"
         },
         {
-          "headline": "Billionaire Ray Dalio Trimmed Nvidia During the Sell-Off. Here's the AI Stock His Firm Bought Instead.",
-          "summary": "Billionaire Ray Dalio has spent all year warning that AI stocks are in a bubble, and his firm's latest filing shows him trimming Nvidia and loading up on a very different, already profitable AI stock instead.",
+          "headline": "Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028.",
+          "summary": "Are strong financial results enough to pull the chipmaker's stock out of its nosedive?",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c3e26d19610592719236ab0806b38175bc306e8bf429c1911a33eccad61f6178"
+          "url": "https://finnhub.io/api/news?id=0f2e0af1c0c01d7ac2ce2e2a0a8eb95c2e3a94d11b3b292f5c3584e828a5b0c0"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Michael Burry Names His Suspect In Nvidia’s Pay-Later Mystery — Gene Munster Calls The 10-Q A ‘Material Positive’ / Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP / Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet / Billionaire Ray Dalio Trimmed Nvidia During the Sell-Off. Here's the AI Stock His Firm Bought Instead.",
+      "news_summary": "최근 뉴스 헤드라인: Nvidia’s 10-Q Filing With No Retrospective Change, Strong Broadcom Report Soothed AI Investors This Week / How Risky Is Nvidia Stock Right Now? / Nvidia Stock Faces Export Probe And AI Project Funding Risks / Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028.",
       "recommendation": {
         "symbol": "NVDA",
         "period": "2026-12-01",
@@ -47,40 +47,40 @@
       }
     },
     "INTC": {
-      "price": 57.55,
-      "change_pct": 3.9747,
-      "prev_close": 55.35,
+      "price": 53.28,
+      "change_pct": -7.4196,
+      "prev_close": 57.55,
       "pe_ttm": null,
       "week52_high": 142.35,
       "week52_low": 34.95,
-      "easy_explanation": "오늘 전일 대비 3.97% 올랐어요. 최근 1년 최저가~최고가 구간에서 21% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 7.42% 내렸어요. 최근 1년 최저가~최고가 구간에서 17% 지점에 있어요.",
       "news": [
         {
-          "headline": "Intel Stock Has Been Cut in Half From a Record High for the 5th Time Since 1980. History Says How Long the Other 4 Comebacks Took.",
-          "summary": "The chipmaker made it back to a new high all four times, but one of those trips took almost 26 years.",
+          "headline": "Is Intel (INTC) Expensive On Its AI Data Collaboration News?",
+          "summary": "Intel (INTC) is back in focus after Duality Technologies announced a three way collaboration with Intel and Red Hat to support stricter control of sensitive AI data, models, and workloads across different computing environments. Intel's share price has been under pressure despite the AI headlines, with the stock falling 7.42% over the last day and 15.51% across the past week. This has contributed to a 48.24% decline in the 90-day share price return, even as the year-to-date share price return...",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c533d9659e99fb0b0a8b6c168db36a8f7cf00cca5fc77fd0f7f553a5314c4acd"
+          "url": "https://finnhub.io/api/news?id=d5a7e810999d3490b00c2e72372374d990693208767070452a80929244c78a36"
         },
         {
-          "headline": "Intel Corporation (INTC) Presents at Barclays 24th Annual Global Technology Conference Transcript",
-          "summary": "Intel Corporation (INTC) Barclays 24th Annual Global Technology Conference December 9, 2026 3:50 PM ESTCompany ParticipantsDavid Zinsner - Executive VP, CFO...",
+          "headline": "Intel Has Not Yet Turned The Corner",
+          "summary": "Intel's server gains reflect 54% higher processor prices and roughly 10% unit growth, against a $1.9 billion Q3 foundry loss and 40x forward earnings.",
           "source": "SeekingAlpha",
-          "url": "https://finnhub.io/api/news?id=20a6ff5c538adb25e96d76426d628bfd23e94e0f65ebcb4e8e228f09d8e52791"
+          "url": "https://finnhub.io/api/news?id=de9b8fb5a013214840f773bf31e1848d148a48c03a30f236fc79e9285708c22a"
         },
         {
-          "headline": "Intel Sees AI CPU Demand Surge, but Supply Constraints Threaten 2027 Growth",
-          "summary": "Intel (NASDAQ:INTC) continues to see strong demand for data center CPUs tied to artificial intelligence, but depleted inventories and production constraints will limit its ability to meet orders in the first half of 2027, Chief Financial Officer David Zinsner said at the Barclays TMT Conference. Zi",
+          "headline": "Citi’s $90 Target Says Intel’s 63% Plunge Went Too Far. It All Comes Down to 2028",
+          "summary": "Key TakeawaysCiti cut its Intel price target to $90 from $100 on Dec. 10 and kept its Buy rating, 69% above the latest close.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=eba15118ef1a9b7d7a04d95e77e06a09dd86d17318f48d6b2c1f9bcfd61fa729"
+          "url": "https://finnhub.io/api/news?id=4880829e0406b0b5930dbdd4d1eb67500478f60a4d5dd50b24607925810abe18"
         },
         {
-          "headline": "Most Active S&P 500 Stocks Today: INTC, BAC and T Lead Volume",
-          "summary": "S&P 500 most active stocks today include INTC, BAC, T, F, SMCI, UBER, RKT, ORCL, CSCO and NFLX, with volume versus 50-day averages and price moves.",
-          "source": "ChartMill",
-          "url": "https://finnhub.io/api/news?id=be442ae1a0233555d23da9ef4891ac7d76067dd04cfc83f885082917b8a21c32"
+          "headline": "Fmr. Intel CLO on What Boards Can Learn From Nvidia",
+          "summary": "Jensen Huang is meeting behind closed doors with the House Intelligence Committee as NVIDIA faces questions following a delayed 10-Q filing. April Miller Boyce, Former Chief Legal Officer at Intel, says compliance risks of this kind should reach the audit committee and full board if material. She speaks with Romaine Bostick on \"The Close.\"",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=a21299624eca7532ca3fd9b961f4f6407544c11158f7bd7efb3283ac798b2295"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Intel Stock Has Been Cut in Half From a Record High for the 5th Time Since 1980. History Says How Long the Other 4 Comebacks Took. / Intel Corporation (INTC) Presents at Barclays 24th Annual Global Technology Conference Transcript / Intel Sees AI CPU Demand Surge, but Supply Constraints Threaten 2027 Growth / Most Active S&P 500 Stocks Today: INTC, BAC and T Lead Volume",
+      "news_summary": "최근 뉴스 헤드라인: Is Intel (INTC) Expensive On Its AI Data Collaboration News? / Intel Has Not Yet Turned The Corner / Citi’s $90 Target Says Intel’s 63% Plunge Went Too Far. It All Comes Down to 2028 / Fmr. Intel CLO on What Boards Can Learn From Nvidia",
       "recommendation": {
         "symbol": "INTC",
         "period": "2026-12-01",
