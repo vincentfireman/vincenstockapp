@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-11 10:46",
+  "updated_at": "2026-12-12 10:52",
   "stocks": {
     "NVDA": {
-      "price": 125.57,
-      "change_pct": -5.4585,
-      "prev_close": 132.82,
-      "pe_ttm": 14.1475,
+      "price": 127.53,
+      "change_pct": 1.5609,
+      "prev_close": 125.57,
+      "pe_ttm": 13.3198,
       "week52_high": 243.37,
       "week52_low": 124.5,
-      "easy_explanation": "오늘 전일 대비 5.46% 내렸어요. PER은 14.1배로, 회사가 1년에 버는 돈의 14배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 1% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 1.56% 올랐어요. PER은 13.3배로, 회사가 1년에 버는 돈의 13배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 3% 지점에 있어요.",
       "news": [
         {
-          "headline": "Nvidia’s 10-Q Filing With No Retrospective Change, Strong Broadcom Report Soothed AI Investors This Week",
-          "summary": "Nvidia kept its previously reported figures intact, according to the 10-Q filed after a delay on Wednesday, providing some relief to investors.",
+          "headline": "Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves",
+          "summary": "Key TakeawaysNvidia is down about 47% from its high, and Piper Sandler’s Michael Kantrowitz was introduced on CNBC as saying the AI trade’s best days are behind it. Much of that pessimism is already in the price, since Nvidia trades at 8.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c3867699613d499658284aee6bcd26d881d923fc1981240349dedf8766f776e3"
+          "url": "https://finnhub.io/api/news?id=ef4d4322ea4b5ef2a837fdd10e9e090361a3b76c81ec869be8eeb6689524f65c"
         },
         {
-          "headline": "How Risky Is Nvidia Stock Right Now?",
-          "summary": "One key risk just disappeared.",
+          "headline": "Nvidia Bull Says Huang’s Return Could Cement Company’s AI Lead Despite ‘Lapses In Judgment’ — ‘Jensen 2.0’",
+          "summary": "During an interview with CNBC, Gerstner argued that Nvidia should move past the controversy and refocus on its AI ambitions, while adding that Huang deserves another opportunity.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=f65a319eac0a4e42455436e78ed2ad9ab8162f39f10755cb787155c4a74ec893"
+          "url": "https://finnhub.io/api/news?id=e193fe637a16358527f9aa91bab49c8452867c893296135183b1a929d6d2d821"
         },
         {
-          "headline": "Nvidia Stock Faces Export Probe And AI Project Funding Risks",
-          "summary": "Nvidia recently filed a delayed 10-Q that disclosed material weaknesses in internal controls, multiple government investigations into export-control compliance, and potential fines related to chip shipments, while an Nvidia-backed partner, Nscale, paused a major AI data center project due to financing challenges. These disclosures show Nvidia is now exposed not only to regulatory and governance risk around export rules and leadership conduct, but also to funding strains at key neocloud...",
+          "headline": "Nvidia Is Still Down 42% From Its High After Jensen Huang's Testimony in Congress. Here's What I'm Doing Before 2027.",
+          "summary": "Nvidia has a lot of negative press driving its stock down.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=b205de050c6dce9c94096a0c68021b4425b4ecddf40aa4b6fe0177311caf47c0"
+          "url": "https://finnhub.io/api/news?id=7dbb52abab22a097eaecd0d857120b36a1a11cef6773471b6719288f203be776"
         },
         {
-          "headline": "Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028.",
-          "summary": "Are strong financial results enough to pull the chipmaker's stock out of its nosedive?",
+          "headline": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
+          "summary": "During an interview with CNBC, Ives said concerns around Nvidia, financing challenges and the pullback in data center projects have created a volatile environment for AI stocks.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=0f2e0af1c0c01d7ac2ce2e2a0a8eb95c2e3a94d11b3b292f5c3584e828a5b0c0"
+          "url": "https://finnhub.io/api/news?id=54876dc7cd594323cb3d542e02391197a14942a6c04a20ccae3e28b14f050d41"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Nvidia’s 10-Q Filing With No Retrospective Change, Strong Broadcom Report Soothed AI Investors This Week / How Risky Is Nvidia Stock Right Now? / Nvidia Stock Faces Export Probe And AI Project Funding Risks / Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028.",
+      "news_summary": "최근 뉴스 헤드라인: Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves / Nvidia Bull Says Huang’s Return Could Cement Company’s AI Lead Despite ‘Lapses In Judgment’ — ‘Jensen 2.0’ / Nvidia Is Still Down 42% From Its High After Jensen Huang's Testimony in Congress. Here's What I'm Doing Before 2027. / Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
       "recommendation": {
         "symbol": "NVDA",
         "period": "2026-12-01",
@@ -47,40 +47,40 @@
       }
     },
     "INTC": {
-      "price": 53.28,
-      "change_pct": -7.4196,
-      "prev_close": 57.55,
+      "price": 54.65,
+      "change_pct": 2.5713,
+      "prev_close": 53.28,
       "pe_ttm": null,
       "week52_high": 142.35,
       "week52_low": 34.95,
-      "easy_explanation": "오늘 전일 대비 7.42% 내렸어요. 최근 1년 최저가~최고가 구간에서 17% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 2.57% 올랐어요. 최근 1년 최저가~최고가 구간에서 18% 지점에 있어요.",
       "news": [
         {
-          "headline": "Is Intel (INTC) Expensive On Its AI Data Collaboration News?",
-          "summary": "Intel (INTC) is back in focus after Duality Technologies announced a three way collaboration with Intel and Red Hat to support stricter control of sensitive AI data, models, and workloads across different computing environments. Intel's share price has been under pressure despite the AI headlines, with the stock falling 7.42% over the last day and 15.51% across the past week. This has contributed to a 48.24% decline in the 90-day share price return, even as the year-to-date share price return...",
+          "headline": "Intel Stock Has Moved 7% or More in a Day 40 Times in 2026. Here's How Big a Position I Think Makes Sense.",
+          "summary": "On its worst day this year, the chip stock opened 26% lower and kept falling.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=d5a7e810999d3490b00c2e72372374d990693208767070452a80929244c78a36"
+          "url": "https://finnhub.io/api/news?id=a60c4ee13e7bb87bb2743929ebbdd24aff7e0c38be155a1486639b493af9aa3d"
         },
         {
-          "headline": "Intel Has Not Yet Turned The Corner",
-          "summary": "Intel's server gains reflect 54% higher processor prices and roughly 10% unit growth, against a $1.9 billion Q3 foundry loss and 40x forward earnings.",
-          "source": "SeekingAlpha",
-          "url": "https://finnhub.io/api/news?id=de9b8fb5a013214840f773bf31e1848d148a48c03a30f236fc79e9285708c22a"
+          "headline": "Intel (INTC) Stock Gets Fair Value Trim As Analysts Split On AI And PC Risks",
+          "summary": "Intel’s fair value estimate has been adjusted slightly lower, moving from US$90.65 to US$88.71, which may catch your eye if you track valuation targets closely. This refinement lines up with a mixed analyst narrative, where optimism around data center and AI potential is balanced by concerns over PCs, supply and foundry execution that feed into more restrained price targets. As you read on, you will see how this evolving story shapes expectations and how to keep up with the shifts in Intel’s...",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=ed19e0399184b0f536669fd612df592c09b27451851b816d0d959b43ee3fa12a"
         },
         {
-          "headline": "Citi’s $90 Target Says Intel’s 63% Plunge Went Too Far. It All Comes Down to 2028",
-          "summary": "Key TakeawaysCiti cut its Intel price target to $90 from $100 on Dec. 10 and kept its Buy rating, 69% above the latest close.",
+          "headline": "Jim Cramer Calls Intel His “Biggest Investing Mistake of 2026”",
+          "summary": "Cramer sold a stock he once trusted and moved the money to its fiercest rival, citing promises that kept slipping. Intel's data center business is booming, so why did a veteran picker still decide the turnaround story had run out of road?",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=4880829e0406b0b5930dbdd4d1eb67500478f60a4d5dd50b24607925810abe18"
+          "url": "https://finnhub.io/api/news?id=2077427e7006ed78c6212c2208e760c9990f9ab31abffb44a2df1264ba02662e"
         },
         {
-          "headline": "Fmr. Intel CLO on What Boards Can Learn From Nvidia",
-          "summary": "Jensen Huang is meeting behind closed doors with the House Intelligence Committee as NVIDIA faces questions following a delayed 10-Q filing. April Miller Boyce, Former Chief Legal Officer at Intel, says compliance risks of this kind should reach the audit committee and full board if material. She speaks with Romaine Bostick on \"The Close.\"",
+          "headline": "Intel Lost 16% in a Week. Citi Just Cut Its Target, but Still Sees 69% Upside",
+          "summary": "Key TakeawaysIntel stock fell 16% in the past week as AI-spending worries sank chip stocks, Nvidia and AMD included. Intel’s own problem is supply: it can’t make enough server chips until 2027’s second half.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=a21299624eca7532ca3fd9b961f4f6407544c11158f7bd7efb3283ac798b2295"
+          "url": "https://finnhub.io/api/news?id=aa9d0198e1ea7b39502a1a033b21f04a1b259b735101bea6807516ce5d002975"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Is Intel (INTC) Expensive On Its AI Data Collaboration News? / Intel Has Not Yet Turned The Corner / Citi’s $90 Target Says Intel’s 63% Plunge Went Too Far. It All Comes Down to 2028 / Fmr. Intel CLO on What Boards Can Learn From Nvidia",
+      "news_summary": "최근 뉴스 헤드라인: Intel Stock Has Moved 7% or More in a Day 40 Times in 2026. Here's How Big a Position I Think Makes Sense. / Intel (INTC) Stock Gets Fair Value Trim As Analysts Split On AI And PC Risks / Jim Cramer Calls Intel His “Biggest Investing Mistake of 2026” / Intel Lost 16% in a Week. Citi Just Cut Its Target, but Still Sees 69% Upside",
       "recommendation": {
         "symbol": "INTC",
         "period": "2026-12-01",
