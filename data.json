@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-15 15:15",
+  "updated_at": "2026-12-16 09:25",
   "stocks": {
     "NVDA": {
-      "price": 120.33,
-      "change_pct": -2.6614,
+      "price": 119.22,
+      "change_pct": -3.5593,
       "prev_close": 123.62,
-      "pe_ttm": 13.5277,
+      "pe_ttm": 13.1129,
       "week52_high": 243.37,
-      "week52_low": 123.88,
-      "easy_explanation": "오늘 전일 대비 2.66% 내렸어요. PER은 13.5배로, 회사가 1년에 버는 돈의 14배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 -3% 지점에 있어요.",
+      "week52_low": 123.54,
+      "easy_explanation": "오늘 전일 대비 3.56% 내렸어요. PER은 13.1배로, 회사가 1년에 버는 돈의 13배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 -4% 지점에 있어요.",
       "news": [
         {
-          "headline": "Procter & Gamble's 11% annualized return since 1972 now outpaces Nvidia as the AI trade struggles",
-          "summary": "Ballooning AI spending, debt and rate hikes have investors spooked, but some stocks are still enjoying steady growth.",
+          "headline": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
+          "summary": "Micron made BofA’s top five alongside Marvell, Coherent and Synopsys despite a price target cut ahead of Thursday’s earnings.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=0767cf4ebcb875361a47b1a0912ee26fe8bf753b3da28b08178bae03d631c281"
+          "url": "https://finnhub.io/api/news?id=773fb4ce35580fa7b64fd58553cd41999ae567dbb8c8ee9209d55f4a3c85f96d"
         },
         {
-          "headline": "Nvidia Just Hit a 52-Week Low. Here Are 5 Reasons to Buy It",
-          "summary": "Nvidia hit a new 52-week low on Dec. 14, and the shares now cost less than they did when the CEO's office was vacant. Here is the bull case for buying the dip.",
+          "headline": "Nvidia’s Huang Faces Fresh Scrutiny As New York Reportedly Probes Board Oversight — Lutnick Defends Export Controls",
+          "summary": "The state’s attorney general is investigating whether Nvidia’s board knew about CEO Jensen Huang’s extramarital affairs and the company’s dealings with Megaspeed.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=faf06c0291b3dca352793b5783b09a41fa4d0eee93b63a5cff79bd342694a369"
+          "url": "https://finnhub.io/api/news?id=f378f07b124cfef1aedad7c1244a657f2106695129901a04d3e235811742ab8e"
         },
         {
-          "headline": "Wall Street Is Comparing Nvidia to Cisco, but What Does Its Own History Tells Us?",
-          "summary": "Wall Street keeps calling Nvidia the next Cisco as the stock craters. But the chipmaker has already survived three brutal collapses, and each one hinged on a single question that decides how this one ends.",
+          "headline": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait",
+          "summary": "Nvidia stock must double to regain its high. Only 25% of surveyed retail investors expect that within a year.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=2020a884d24e7159402d7715299c5a37ddfb7ac65bdef2a02344280c1fde228f"
+          "url": "https://finnhub.io/api/news?id=27c0c07fcbfd729d34e985dfef996ed3195b1a4754eadd857b597d4c2d07d9e3"
         },
         {
-          "headline": "Nvidia Could Get Micronized at This Rate. Here’s Why",
-          "summary": "Nvidia's revenue more than doubled, yet its stock now trades like a memory maker. Material weaknesses, federal probes, and a Thursday testimony could decide whether the AI giant earns back its premium or slips further.",
+          "headline": "Jensen Huang's Affairs With Foreign Women Spark 'Blackmail' Fears in Congress as Nvidia Defends His Testimony",
+          "summary": "Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang reportedly told a closed-door House Intelligence Committee session last week that he had affairs with more foreign nationals than he had previously acknowledged, while the company said his testimony was accurate. Closed-Door Disclosure Huang acknowledged a relationship with a woman in Taiwan and at least one other foreign woman, according to a New York Times report, citing people familiar with his presentation. He offered few details and did not name t",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=feffd3a372714d57e49ab5dc530faca1b67146bbb16781445324b4d47ddf9a29"
+          "url": "https://finnhub.io/api/news?id=b65e2c65bc57374cdac09adf689f6596b9acdb323ec7c0f8c0e4bbc798912e24"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Procter & Gamble's 11% annualized return since 1972 now outpaces Nvidia as the AI trade struggles / Nvidia Just Hit a 52-Week Low. Here Are 5 Reasons to Buy It / Wall Street Is Comparing Nvidia to Cisco, but What Does Its Own History Tells Us? / Nvidia Could Get Micronized at This Rate. Here’s Why",
+      "news_summary": "최근 뉴스 헤드라인: NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027 / Nvidia’s Huang Faces Fresh Scrutiny As New York Reportedly Probes Board Oversight — Lutnick Defends Export Controls / Nvidia Stock Must Double, and Retail Investors Expect a Long Wait / Jensen Huang's Affairs With Foreign Women Spark 'Blackmail' Fears in Congress as Nvidia Defends His Testimony",
       "recommendation": {
         "symbol": "NVDA",
         "period": "2026-12-01",
@@ -47,40 +47,40 @@
       }
     },
     "INTC": {
-      "price": 51.78,
-      "change_pct": -0.1543,
+      "price": 51.32,
+      "change_pct": -1.0413,
       "prev_close": 51.86,
       "pe_ttm": null,
       "week52_high": 142.35,
       "week52_low": 34.95,
-      "easy_explanation": "오늘 전일 대비 0.15% 내렸어요. 최근 1년 최저가~최고가 구간에서 16% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 1.04% 내렸어요. 최근 1년 최저가~최고가 구간에서 15% 지점에 있어요.",
       "news": [
         {
-          "headline": "Apple vs. Intel: As AI Stocks Face Growing Scrutiny, Which Tech Giant Offers Better Value for 2027?",
-          "summary": "Apple's enormous cash-generating business and Intel's ambitious semiconductor turnaround present two very different investment opportunities as the technology industry heads into 2027.",
+          "headline": "What Intel Doubters Overlooked",
+          "summary": "If Intel sat on your watchlist instead of in your account, the move over the last twelve months might feel expensive. Holding Intel over the past year would have returned 37.6%, including dividends. That outcome now raises a sharper question. If the stock was priced off low expectations of its restructuring and AI plans in late 2025, what clues in that slimmer 3.5% revenue growth assumption could have signalled a bigger rerating risk or opportunity? On Simply Wall St, a Narrative is an...",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=4e60e43bbd12323379c0007bc1b940061570269e05a8fae198d827200752c1c3"
+          "url": "https://finnhub.io/api/news?id=4b09c5829b2b71d01da4633c4c2dd8f8db5ae9b614883818b85d094475d8b406"
         },
         {
-          "headline": "Market Chatter: Intel Joins Toray Engineering in Tackling Chip-Packaging Bottleneck",
-          "summary": "Intel (INTC) is working with Japan's Toray Engineering on a key technology for AI chips to improve c",
+          "headline": "Why Some Investors Should Consider Buying Intel Stock Here",
+          "summary": "Intel's shares are meaningfully undervalued after their overdone decline.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=6ad3164dba846c9f21a0a30f50a8a2ccbe3c59108bfb5e3f54e6c46bb76a4fb0"
+          "url": "https://finnhub.io/api/news?id=37bc92e632c927c94aaa05c7c90bdfcfc135a9ecc1caba67c17620e0366aa47a"
         },
         {
-          "headline": "NBIS, CRWV, SNDK, INTC Tumble Over 50% In Q4 — Retail Traders Say AI Pullback Is A Buying Opportunity",
-          "summary": "Major AI-linked stocks have sold off sharply in recent months as investors question the sky-high valuations and whether heavy AI spending will deliver returns.",
+          "headline": "Intel Stock Could Have a Second Chance at Becoming a Wall Street Favorite",
+          "summary": "Intel just posted a record quarter, yet the stock has lost more than a third of its September value. Data center demand is outrunning supply, so why is Wall Street still treating the chipmaker like a turnaround gone wrong?",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=d3772afe840ba4ff5bdb1bf7d6f2f8d0a1cdf545d6025cb1cbf18c2dd6347034"
+          "url": "https://finnhub.io/api/news?id=bde7d83cffe3b74a8b1d0e56085ea24daba7518107ed1883340180025fc43693"
         },
         {
-          "headline": "Intel Is Down 4% Today and 16% Over the Past Month, Erasing Part of Its Big 2026 Rally. What Will It Take to Get INTC Stock Back to $60?",
-          "summary": "Intel is sliding with the chip sector, yet it is holding up better than AMD, NVIDIA and Taiwan Semiconductor. Four conditions stand between the stock and a return to $60, and Wall Street is split on whether Intel can meet them.",
+          "headline": "Why Did Intel Stock Fall On Monday?",
+          "summary": "If you own Intel stock, you may be wondering why it fell 5.1% on Monday, December 14, a day when the S&P 500 slipped 1.2%. The earnings calendar and S&P index releases showed nothing for Intel from December 9 to December 14, and it filed nothing with the SEC on December 14. Most chip stocks fell that day too. The bigger question for your money is how far Intel's PC chip sales will drop by the end of the year.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=415344e69b77816625325064c4d8b3d2afc830430323217ba8c4e288994d4cb8"
+          "url": "https://finnhub.io/api/news?id=de6f3533e613d7d37cefeef4514e83b921c87747aa08601d763d68b80c188519"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Apple vs. Intel: As AI Stocks Face Growing Scrutiny, Which Tech Giant Offers Better Value for 2027? / Market Chatter: Intel Joins Toray Engineering in Tackling Chip-Packaging Bottleneck / NBIS, CRWV, SNDK, INTC Tumble Over 50% In Q4 — Retail Traders Say AI Pullback Is A Buying Opportunity / Intel Is Down 4% Today and 16% Over the Past Month, Erasing Part of Its Big 2026 Rally. What Will It Take to Get INTC Stock Back to $60?",
+      "news_summary": "최근 뉴스 헤드라인: What Intel Doubters Overlooked / Why Some Investors Should Consider Buying Intel Stock Here / Intel Stock Could Have a Second Chance at Becoming a Wall Street Favorite / Why Did Intel Stock Fall On Monday?",
       "recommendation": {
         "symbol": "INTC",
         "period": "2026-12-01",
