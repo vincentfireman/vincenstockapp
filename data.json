@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-16 09:25",
+  "updated_at": "2026-12-17 01:42",
   "stocks": {
     "NVDA": {
-      "price": 119.22,
-      "change_pct": -3.5593,
-      "prev_close": 123.62,
-      "pe_ttm": 13.1129,
+      "price": 123.28,
+      "change_pct": 3.4055,
+      "prev_close": 119.22,
+      "pe_ttm": 12.6462,
       "week52_high": 243.37,
-      "week52_low": 123.54,
-      "easy_explanation": "오늘 전일 대비 3.56% 내렸어요. PER은 13.1배로, 회사가 1년에 버는 돈의 13배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 -4% 지점에 있어요.",
+      "week52_low": 119.11,
+      "easy_explanation": "오늘 전일 대비 3.41% 올랐어요. PER은 12.6배로, 회사가 1년에 버는 돈의 13배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 3% 지점에 있어요.",
       "news": [
         {
-          "headline": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
-          "summary": "Micron made BofA’s top five alongside Marvell, Coherent and Synopsys despite a price target cut ahead of Thursday’s earnings.",
+          "headline": "Anthropic in talks to raise $17B in debt financing to buy Nvidia chips in wake of Jensen Huang scandal: report",
+          "summary": "It would be the first deal as part of a $500 billion financing agreement that Nvidia CEO Jensen Huang announced earlier this year.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=773fb4ce35580fa7b64fd58553cd41999ae567dbb8c8ee9209d55f4a3c85f96d"
+          "url": "https://finnhub.io/api/news?id=0b1a8ee7a8ecd87275d75e5dcc6fc75c634bd5f0d334b69c08c3a31aa757dc6d"
         },
         {
-          "headline": "Nvidia’s Huang Faces Fresh Scrutiny As New York Reportedly Probes Board Oversight — Lutnick Defends Export Controls",
-          "summary": "The state’s attorney general is investigating whether Nvidia’s board knew about CEO Jensen Huang’s extramarital affairs and the company’s dealings with Megaspeed.",
+          "headline": "SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia",
+          "summary": "The plans do not involve Terafab, the advanced chip manufacturing complex that Tesla and SpaceX are developing in Texas, Reuters reported, citing sources.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=f378f07b124cfef1aedad7c1244a657f2106695129901a04d3e235811742ab8e"
+          "url": "https://finnhub.io/api/news?id=1a7eaf0b3aeaa11c41b1a1ac707c28d9a9a7db90768f314f1899d3b79de6fa92"
         },
         {
-          "headline": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait",
-          "summary": "Nvidia stock must double to regain its high. Only 25% of surveyed retail investors expect that within a year.",
+          "headline": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
+          "summary": "A bone toss to the bulls: Nvidia stock has been cut in half seven times before and came back to reach an all-time high.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=27c0c07fcbfd729d34e985dfef996ed3195b1a4754eadd857b597d4c2d07d9e3"
+          "url": "https://finnhub.io/api/news?id=62859701a0a7fb7ea71cf3be417513423576c7a654a1823624cbf7f034fb7dc0"
         },
         {
-          "headline": "Jensen Huang's Affairs With Foreign Women Spark 'Blackmail' Fears in Congress as Nvidia Defends His Testimony",
-          "summary": "Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang reportedly told a closed-door House Intelligence Committee session last week that he had affairs with more foreign nationals than he had previously acknowledged, while the company said his testimony was accurate. Closed-Door Disclosure Huang acknowledged a relationship with a woman in Taiwan and at least one other foreign woman, according to a New York Times report, citing people familiar with his presentation. He offered few details and did not name t",
+          "headline": "Wall Street is scrambling to influence lawmakers with Howard Lutnick caught in the middle as Nvidia saga unwinds on Capitol Hill: sources",
+          "summary": "These \"Nvidia market influencers\" could have a major impact on how Lutnick fares during the hearings.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=b65e2c65bc57374cdac09adf689f6596b9acdb323ec7c0f8c0e4bbc798912e24"
+          "url": "https://finnhub.io/api/news?id=ce8910136a2429cac810d004300aa6f517b581355feb3a1cc8b2088bb0493b74"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027 / Nvidia’s Huang Faces Fresh Scrutiny As New York Reportedly Probes Board Oversight — Lutnick Defends Export Controls / Nvidia Stock Must Double, and Retail Investors Expect a Long Wait / Jensen Huang's Affairs With Foreign Women Spark 'Blackmail' Fears in Congress as Nvidia Defends His Testimony",
+      "news_summary": "최근 뉴스 헤드라인: Anthropic in talks to raise $17B in debt financing to buy Nvidia chips in wake of Jensen Huang scandal: report / SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia / History favors Nvidia bulls: The stock's past 50% drops all ended in recovery / Wall Street is scrambling to influence lawmakers with Howard Lutnick caught in the middle as Nvidia saga unwinds on Capitol Hill: sources",
       "recommendation": {
         "symbol": "NVDA",
         "period": "2026-12-01",
@@ -47,40 +47,40 @@
       }
     },
     "INTC": {
-      "price": 51.32,
-      "change_pct": -1.0413,
-      "prev_close": 51.86,
+      "price": 53.65,
+      "change_pct": 4.5401,
+      "prev_close": 51.32,
       "pe_ttm": null,
       "week52_high": 142.35,
       "week52_low": 34.95,
-      "easy_explanation": "오늘 전일 대비 1.04% 내렸어요. 최근 1년 최저가~최고가 구간에서 15% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 4.54% 올랐어요. 최근 1년 최저가~최고가 구간에서 17% 지점에 있어요.",
       "news": [
         {
-          "headline": "What Intel Doubters Overlooked",
-          "summary": "If Intel sat on your watchlist instead of in your account, the move over the last twelve months might feel expensive. Holding Intel over the past year would have returned 37.6%, including dividends. That outcome now raises a sharper question. If the stock was priced off low expectations of its restructuring and AI plans in late 2025, what clues in that slimmer 3.5% revenue growth assumption could have signalled a bigger rerating risk or opportunity? On Simply Wall St, a Narrative is an...",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=4b09c5829b2b71d01da4633c4c2dd8f8db5ae9b614883818b85d094475d8b406"
+          "headline": "Most-Active S&P 500 Stocks on Dec. 16, 2026: NVIDIA, SanDisk and Intel Lead",
+          "summary": "Most-active S&P 500 stocks on Dec. 16, 2026: NVIDIA led volume with 184.41 million shares, while SanDisk and Micron posted the largest price gains.",
+          "source": "ChartMill",
+          "url": "https://finnhub.io/api/news?id=b2fa39ff6382a3eab3b3d07e44ec5d133292d1e09d5f3440865387c88a23d30a"
         },
         {
-          "headline": "Why Some Investors Should Consider Buying Intel Stock Here",
-          "summary": "Intel's shares are meaningfully undervalued after their overdone decline.",
+          "headline": "Intel Stocks Climb 3.52% With Chip Rally Though Export Readout Changes Little for It",
+          "summary": "Most of what Intel sells in China needs no new license, so supply constraints and foundry progress matter more.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=37bc92e632c927c94aaa05c7c90bdfcfc135a9ecc1caba67c17620e0366aa47a"
+          "url": "https://finnhub.io/api/news?id=7abb8a8ea1d2b8d4451e60ae24bbc537dbbd0f4ad4011e6a19ccee4e9fe29098"
         },
         {
-          "headline": "Intel Stock Could Have a Second Chance at Becoming a Wall Street Favorite",
-          "summary": "Intel just posted a record quarter, yet the stock has lost more than a third of its September value. Data center demand is outrunning supply, so why is Wall Street still treating the chipmaker like a turnaround gone wrong?",
+          "headline": "Bechtel to Complete Intel's Arizona Chipmaking Facility",
+          "summary": "Intel Corporation has selected Bechtel as the engineering, procurement, and construction (EPC) partner to complete Fab 62, an advanced semiconductor fabrication facility at Intel's Ocotillo campus in Chandler, Arizona.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=bde7d83cffe3b74a8b1d0e56085ea24daba7518107ed1883340180025fc43693"
+          "url": "https://finnhub.io/api/news?id=76d2c3abfbd5f99af0a35b9d246027afc3afcef4d7a7490510d18d3fb6d94bb6"
         },
         {
-          "headline": "Why Did Intel Stock Fall On Monday?",
-          "summary": "If you own Intel stock, you may be wondering why it fell 5.1% on Monday, December 14, a day when the S&P 500 slipped 1.2%. The earnings calendar and S&P index releases showed nothing for Intel from December 9 to December 14, and it filed nothing with the SEC on December 14. Most chip stocks fell that day too. The bigger question for your money is how far Intel's PC chip sales will drop by the end of the year.",
+          "headline": "Intel Corporation (INTC) Positioned to Meet Demand for Non-Taiwanese Advanced Chip Capacity",
+          "summary": "Baron Capital, an investment management company, released its third-quarter 2026 investor letter for its “Baron Technology ETF”. The letter can be downloaded here. During the third quarter, Baron Technology ETF declined 4.50% (NAV), underperforming the MSCI ACWI Information Technology Index, which gained 4.37%. Despite a mixed market, the S&P 500 and NASDAQ reached new highs, […]",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=de6f3533e613d7d37cefeef4514e83b921c87747aa08601d763d68b80c188519"
+          "url": "https://finnhub.io/api/news?id=1fad19b75869a58d40fc688ec8a6760dbbde939e1089fd1fb1add99e8617b411"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: What Intel Doubters Overlooked / Why Some Investors Should Consider Buying Intel Stock Here / Intel Stock Could Have a Second Chance at Becoming a Wall Street Favorite / Why Did Intel Stock Fall On Monday?",
+      "news_summary": "최근 뉴스 헤드라인: Most-Active S&P 500 Stocks on Dec. 16, 2026: NVIDIA, SanDisk and Intel Lead / Intel Stocks Climb 3.52% With Chip Rally Though Export Readout Changes Little for It / Bechtel to Complete Intel's Arizona Chipmaking Facility / Intel Corporation (INTC) Positioned to Meet Demand for Non-Taiwanese Advanced Chip Capacity",
       "recommendation": {
         "symbol": "INTC",
         "period": "2026-12-01",
