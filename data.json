@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-17 01:42",
+  "updated_at": "2026-12-18 00:11",
   "stocks": {
     "NVDA": {
-      "price": 123.28,
-      "change_pct": 3.4055,
-      "prev_close": 119.22,
-      "pe_ttm": 12.6462,
+      "price": 137.77,
+      "change_pct": 11.7537,
+      "prev_close": 123.28,
+      "pe_ttm": 13.0769,
       "week52_high": 243.37,
-      "week52_low": 119.11,
-      "easy_explanation": "오늘 전일 대비 3.41% 올랐어요. PER은 12.6배로, 회사가 1년에 버는 돈의 13배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 3% 지점에 있어요.",
+      "week52_low": 118.25,
+      "easy_explanation": "오늘 전일 대비 11.75% 올랐어요. PER은 13.1배로, 회사가 1년에 버는 돈의 13배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 16% 지점에 있어요.",
       "news": [
         {
-          "headline": "Anthropic in talks to raise $17B in debt financing to buy Nvidia chips in wake of Jensen Huang scandal: report",
-          "summary": "It would be the first deal as part of a $500 billion financing agreement that Nvidia CEO Jensen Huang announced earlier this year.",
+          "headline": "Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings",
+          "summary": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=0b1a8ee7a8ecd87275d75e5dcc6fc75c634bd5f0d334b69c08c3a31aa757dc6d"
+          "url": "https://finnhub.io/api/news?id=95458439b594f2b39e6be3d6a52f981afb403ab366013c7f79bb7596853caed9"
         },
         {
-          "headline": "SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia",
-          "summary": "The plans do not involve Terafab, the advanced chip manufacturing complex that Tesla and SpaceX are developing in Texas, Reuters reported, citing sources.",
+          "headline": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market",
+          "summary": "Nvidia rises following testimony from Commerce Secretary Howard Lutnick before the Senate, while Moderna is the best stock in the S&P 500 for the trading session after its cancer vaccine shows promise in a mid-stage trial.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=1a7eaf0b3aeaa11c41b1a1ac707c28d9a9a7db90768f314f1899d3b79de6fa92"
+          "url": "https://finnhub.io/api/news?id=5b3a763038a573f74342fd61a8087e3c429fad32b29a0ef01693ce97064afffb"
         },
         {
-          "headline": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
-          "summary": "A bone toss to the bulls: Nvidia stock has been cut in half seven times before and came back to reach an all-time high.",
+          "headline": "Nvidia's dependence on Jensen Huang is becoming a liability",
+          "summary": "The chipmaker’s latest financial filing reveals just how deep that exposure runs.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=62859701a0a7fb7ea71cf3be417513423576c7a654a1823624cbf7f034fb7dc0"
+          "url": "https://finnhub.io/api/news?id=21d8706145ea074e639e50c8cc619f1bfb2218cf3ed7942d39d743964f3f1e06"
         },
         {
-          "headline": "Wall Street is scrambling to influence lawmakers with Howard Lutnick caught in the middle as Nvidia saga unwinds on Capitol Hill: sources",
-          "summary": "These \"Nvidia market influencers\" could have a major impact on how Lutnick fares during the hearings.",
+          "headline": "The AI Trade is Gaining Steam Again as Lutnick Stands by Nvidia. Stocks Soared.",
+          "summary": "Nvidia climbed almost 12% after Lutnick's hearing. Promising research by Moderna and Merck also buoyed markets.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=ce8910136a2429cac810d004300aa6f517b581355feb3a1cc8b2088bb0493b74"
+          "url": "https://finnhub.io/api/news?id=6847d2709b812463e4c9971f1e0795cc3cdb76fc8e63cc7acd14d104260758eb"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Anthropic in talks to raise $17B in debt financing to buy Nvidia chips in wake of Jensen Huang scandal: report / SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia / History favors Nvidia bulls: The stock's past 50% drops all ended in recovery / Wall Street is scrambling to influence lawmakers with Howard Lutnick caught in the middle as Nvidia saga unwinds on Capitol Hill: sources",
+      "news_summary": "최근 뉴스 헤드라인: Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings / Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market / Nvidia's dependence on Jensen Huang is becoming a liability / The AI Trade is Gaining Steam Again as Lutnick Stands by Nvidia. Stocks Soared.",
       "recommendation": {
         "symbol": "NVDA",
         "period": "2026-12-01",
@@ -47,40 +47,40 @@
       }
     },
     "INTC": {
-      "price": 53.65,
-      "change_pct": 4.5401,
-      "prev_close": 51.32,
+      "price": 58.59,
+      "change_pct": 9.2078,
+      "prev_close": 53.65,
       "pe_ttm": null,
       "week52_high": 142.35,
       "week52_low": 34.95,
-      "easy_explanation": "오늘 전일 대비 4.54% 올랐어요. 최근 1년 최저가~최고가 구간에서 17% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 9.21% 올랐어요. 최근 1년 최저가~최고가 구간에서 22% 지점에 있어요.",
       "news": [
         {
-          "headline": "Most-Active S&P 500 Stocks on Dec. 16, 2026: NVIDIA, SanDisk and Intel Lead",
-          "summary": "Most-active S&P 500 stocks on Dec. 16, 2026: NVIDIA led volume with 184.41 million shares, while SanDisk and Micron posted the largest price gains.",
+          "headline": "Intel picks Bechtel for EPC role on $20B Arizona semiconductor fab project",
+          "summary": "The Chandler, Arizona, project is another feather in the cap for Bechtel, which adds to a portfolio that includes fabs in Ohio and New York.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=b36132726bfd1e0e8c63eedad9a4b0af351cc2f909701d416b851f439064a55e"
+        },
+        {
+          "headline": "Intel (INTC) Stock Could Be 33% Undervalued Despite Export Easing Talk",
+          "summary": "Intel has delivered a strong 48.8% share price gain over the past year, helped by a wave of AI related headlines and big manufacturing commitments, which raises a simple question for you as an investor. Is the current US$53.65 price broadly aligned with the cash Intel is expected to generate over time, or has sentiment moved ahead of the underlying cash flows? The 48.8% 1 year return has been powerful enough to reshape long term holders’ outcomes. As a result, today’s valuation now leans...",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=6f7b4fc6fd5b3886ae031d71c388d011aa9ff5363feb29fe97621ae57b85bf75"
+        },
+        {
+          "headline": "Most Active S&P 500 Stocks Today: NVDA, SNDK and INTC Lead Volume",
+          "summary": "Today's most active S&P 500 stocks include NVDA, SNDK and INTC by volume, while Moderna rose 18.49% and most traded below their 50-day average volume.",
           "source": "ChartMill",
-          "url": "https://finnhub.io/api/news?id=b2fa39ff6382a3eab3b3d07e44ec5d133292d1e09d5f3440865387c88a23d30a"
+          "url": "https://finnhub.io/api/news?id=3a380b1f85ebb9d91f386921580c3b595bb7627d2d53e8179b0990ef8ffceac9"
         },
         {
-          "headline": "Intel Stocks Climb 3.52% With Chip Rally Though Export Readout Changes Little for It",
-          "summary": "Most of what Intel sells in China needs no new license, so supply constraints and foundry progress matter more.",
+          "headline": "Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here’s Why Wall Street Isn’t Convinced",
+          "summary": "Intel beat earnings for the fourth straight quarter, yet investors dumped the stock the next day. Behind the selloff sit a booming data center business, a cash-burning foundry, and a model with surprising confidence in where shares go next.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=7abb8a8ea1d2b8d4451e60ae24bbc537dbbd0f4ad4011e6a19ccee4e9fe29098"
-        },
-        {
-          "headline": "Bechtel to Complete Intel's Arizona Chipmaking Facility",
-          "summary": "Intel Corporation has selected Bechtel as the engineering, procurement, and construction (EPC) partner to complete Fab 62, an advanced semiconductor fabrication facility at Intel's Ocotillo campus in Chandler, Arizona.",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=76d2c3abfbd5f99af0a35b9d246027afc3afcef4d7a7490510d18d3fb6d94bb6"
-        },
-        {
-          "headline": "Intel Corporation (INTC) Positioned to Meet Demand for Non-Taiwanese Advanced Chip Capacity",
-          "summary": "Baron Capital, an investment management company, released its third-quarter 2026 investor letter for its “Baron Technology ETF”. The letter can be downloaded here. During the third quarter, Baron Technology ETF declined 4.50% (NAV), underperforming the MSCI ACWI Information Technology Index, which gained 4.37%. Despite a mixed market, the S&P 500 and NASDAQ reached new highs, […]",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=1fad19b75869a58d40fc688ec8a6760dbbde939e1089fd1fb1add99e8617b411"
+          "url": "https://finnhub.io/api/news?id=1903734197e6e2abdea6a2ad128f5ff77053a706817fa022e5787ca50020b765"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Most-Active S&P 500 Stocks on Dec. 16, 2026: NVIDIA, SanDisk and Intel Lead / Intel Stocks Climb 3.52% With Chip Rally Though Export Readout Changes Little for It / Bechtel to Complete Intel's Arizona Chipmaking Facility / Intel Corporation (INTC) Positioned to Meet Demand for Non-Taiwanese Advanced Chip Capacity",
+      "news_summary": "최근 뉴스 헤드라인: Intel picks Bechtel for EPC role on $20B Arizona semiconductor fab project / Intel (INTC) Stock Could Be 33% Undervalued Despite Export Easing Talk / Most Active S&P 500 Stocks Today: NVDA, SNDK and INTC Lead Volume / Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here’s Why Wall Street Isn’t Convinced",
       "recommendation": {
         "symbol": "INTC",
         "period": "2026-12-01",
