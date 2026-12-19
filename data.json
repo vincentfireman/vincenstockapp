@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-18 00:11",
+  "updated_at": "2026-12-19 00:06",
   "stocks": {
     "NVDA": {
-      "price": 137.77,
-      "change_pct": 11.7537,
-      "prev_close": 123.28,
-      "pe_ttm": 13.0769,
+      "price": 141.22,
+      "change_pct": 2.5042,
+      "prev_close": 137.77,
+      "pe_ttm": 14.6139,
       "week52_high": 243.37,
       "week52_low": 118.25,
-      "easy_explanation": "오늘 전일 대비 11.75% 올랐어요. PER은 13.1배로, 회사가 1년에 버는 돈의 13배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 16% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 2.50% 올랐어요. PER은 14.6배로, 회사가 1년에 버는 돈의 15배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 18% 지점에 있어요.",
       "news": [
         {
-          "headline": "Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings",
-          "summary": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late.",
+          "headline": "Nvidia board talked to administration on Huang return day after removal: NYT",
+          "summary": "Yahoo Finance Senior Reporter Brooke DiPalma and Breaking Business News Reporter Jake Conley discuss New York Times reporting that Nvidia's (NVDA) board began talks with the Trump administration about bringing Jensen Huang back the day after his removal, days before chairman Harvey C. Jones said Huang would not return.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=95458439b594f2b39e6be3d6a52f981afb403ab366013c7f79bb7596853caed9"
+          "url": "https://finnhub.io/api/news?id=b628253de262cdd0ae601745149eb89e2abc678deebc74e0c5049e1041bcc4e0"
         },
         {
-          "headline": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market",
-          "summary": "Nvidia rises following testimony from Commerce Secretary Howard Lutnick before the Senate, while Moderna is the best stock in the S&P 500 for the trading session after its cancer vaccine shows promise in a mid-stage trial.",
+          "headline": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
+          "summary": "Apple currently trades at a premium valuation, while Nvidia does not.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=5b3a763038a573f74342fd61a8087e3c429fad32b29a0ef01693ce97064afffb"
+          "url": "https://finnhub.io/api/news?id=1ca0d49a7bd8ef795f5046476f622e4b41af504edea3543b31bbcd8ff67b6799"
         },
         {
-          "headline": "Nvidia's dependence on Jensen Huang is becoming a liability",
-          "summary": "The chipmaker’s latest financial filing reveals just how deep that exposure runs.",
+          "headline": "“I’m Taking the Under” on $1.6 Trillion of AI Capex, Says Marathon’s CEO. Nvidia Has the Most to Lose",
+          "summary": "Key TakeawaysBruce Richards, head of CVC Marathon, said he doesn’t think capital markets can fund $1. 6 trillion to $1.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=21d8706145ea074e639e50c8cc619f1bfb2218cf3ed7942d39d743964f3f1e06"
+          "url": "https://finnhub.io/api/news?id=b74b6d7ee6a8c06e61ab8ce7001a1f9c5099259247e9d7f4b3943035370e7aac"
         },
         {
-          "headline": "The AI Trade is Gaining Steam Again as Lutnick Stands by Nvidia. Stocks Soared.",
-          "summary": "Nvidia climbed almost 12% after Lutnick's hearing. Promising research by Moderna and Merck also buoyed markets.",
+          "headline": "Michael Burry sees new risk for Nvidia and Oracle stock",
+          "summary": "The numbers look impressive today, but Burry is focused on what happens further down the road.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=6847d2709b812463e4c9971f1e0795cc3cdb76fc8e63cc7acd14d104260758eb"
+          "url": "https://finnhub.io/api/news?id=ee6d084a3b9dfff4ef773cdb8b3a70acc8ba7307204b9b903591307ab585cdac"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings / Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market / Nvidia's dependence on Jensen Huang is becoming a liability / The AI Trade is Gaining Steam Again as Lutnick Stands by Nvidia. Stocks Soared.",
+      "news_summary": "최근 뉴스 헤드라인: Nvidia board talked to administration on Huang return day after removal: NYT / If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth / “I’m Taking the Under” on $1.6 Trillion of AI Capex, Says Marathon’s CEO. Nvidia Has the Most to Lose / Michael Burry sees new risk for Nvidia and Oracle stock",
       "recommendation": {
         "symbol": "NVDA",
         "period": "2026-12-01",
@@ -47,40 +47,40 @@
       }
     },
     "INTC": {
-      "price": 58.59,
-      "change_pct": 9.2078,
-      "prev_close": 53.65,
+      "price": 58.8,
+      "change_pct": 0.3584,
+      "prev_close": 58.59,
       "pe_ttm": null,
       "week52_high": 142.35,
       "week52_low": 34.95,
-      "easy_explanation": "오늘 전일 대비 9.21% 올랐어요. 최근 1년 최저가~최고가 구간에서 22% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 0.36% 올랐어요. 최근 1년 최저가~최고가 구간에서 22% 지점에 있어요.",
       "news": [
         {
-          "headline": "Intel picks Bechtel for EPC role on $20B Arizona semiconductor fab project",
-          "summary": "The Chandler, Arizona, project is another feather in the cap for Bechtel, which adds to a portfolio that includes fabs in Ohio and New York.",
+          "headline": "Intel Stocks Fall 4.31% as GF Securities Cuts Target on PC Weakness",
+          "summary": "The cut follows Wells Fargo and Cantor Fitzgerald reductions this week and lands a day after Intel's 9% chip-rally gain.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=b36132726bfd1e0e8c63eedad9a4b0af351cc2f909701d416b851f439064a55e"
+          "url": "https://finnhub.io/api/news?id=fdfe5f36bc8e2d1d7a7d7f41b1a00bed7257665016fda4e4e55d1246ee7341d2"
         },
         {
-          "headline": "Intel (INTC) Stock Could Be 33% Undervalued Despite Export Easing Talk",
-          "summary": "Intel has delivered a strong 48.8% share price gain over the past year, helped by a wave of AI related headlines and big manufacturing commitments, which raises a simple question for you as an investor. Is the current US$53.65 price broadly aligned with the cash Intel is expected to generate over time, or has sentiment moved ahead of the underlying cash flows? The 48.8% 1 year return has been powerful enough to reshape long term holders’ outcomes. As a result, today’s valuation now leans...",
+          "headline": "A 65-Year-Old Who Bought 1,000 Intel Shares at $36 Has Watched a Six-Month Slide Send It Down 57%. Here’s What’s Left of His $98,000 Gain",
+          "summary": "Intel handed one retiree a near six-figure paper gain, then took most of it back in just a few months. Soft guidance, a spooked chip sector, and one structural difference from AMD and NVIDIA explain the damage, and a January date may decide what comes next.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=6f7b4fc6fd5b3886ae031d71c388d011aa9ff5363feb29fe97621ae57b85bf75"
+          "url": "https://finnhub.io/api/news?id=025427713ac7794ff0ebb52be2dde3022471870e81481b682654a9d72bb9a993"
         },
         {
-          "headline": "Most Active S&P 500 Stocks Today: NVDA, SNDK and INTC Lead Volume",
-          "summary": "Today's most active S&P 500 stocks include NVDA, SNDK and INTC by volume, while Moderna rose 18.49% and most traded below their 50-day average volume.",
-          "source": "ChartMill",
-          "url": "https://finnhub.io/api/news?id=3a380b1f85ebb9d91f386921580c3b595bb7627d2d53e8179b0990ef8ffceac9"
+          "headline": "Is Intel Stock Still Telling You The Same Thing?",
+          "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=618ad7f9a56a5cae35844060b83a16fb72815b5ca290ffece93f1bd2224963cc"
         },
         {
-          "headline": "Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here’s Why Wall Street Isn’t Convinced",
-          "summary": "Intel beat earnings for the fourth straight quarter, yet investors dumped the stock the next day. Behind the selloff sit a booming data center business, a cash-burning foundry, and a model with surprising confidence in where shares go next.",
+          "headline": "Why Did Intel Stock Move?",
+          "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=1903734197e6e2abdea6a2ad128f5ff77053a706817fa022e5787ca50020b765"
+          "url": "https://finnhub.io/api/news?id=a2a502de3318e5272be28ae88c99ecf20a32d688f4e948abf9a640d73459474c"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Intel picks Bechtel for EPC role on $20B Arizona semiconductor fab project / Intel (INTC) Stock Could Be 33% Undervalued Despite Export Easing Talk / Most Active S&P 500 Stocks Today: NVDA, SNDK and INTC Lead Volume / Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here’s Why Wall Street Isn’t Convinced",
+      "news_summary": "최근 뉴스 헤드라인: Intel Stocks Fall 4.31% as GF Securities Cuts Target on PC Weakness / A 65-Year-Old Who Bought 1,000 Intel Shares at $36 Has Watched a Six-Month Slide Send It Down 57%. Here’s What’s Left of His $98,000 Gain / Is Intel Stock Still Telling You The Same Thing? / Why Did Intel Stock Move?",
       "recommendation": {
         "symbol": "INTC",
         "period": "2026-12-01",
