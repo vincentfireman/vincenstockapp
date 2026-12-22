@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-19 00:06",
+  "updated_at": "2026-12-22 02:32",
   "stocks": {
     "NVDA": {
-      "price": 141.22,
-      "change_pct": 2.5042,
-      "prev_close": 137.77,
-      "pe_ttm": 14.6139,
+      "price": 141.44,
+      "change_pct": 0.1558,
+      "prev_close": 141.22,
+      "pe_ttm": 14.9798,
       "week52_high": 243.37,
       "week52_low": 118.25,
-      "easy_explanation": "오늘 전일 대비 2.50% 올랐어요. PER은 14.6배로, 회사가 1년에 버는 돈의 15배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 18% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 0.16% 올랐어요. PER은 15.0배로, 회사가 1년에 버는 돈의 15배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 19% 지점에 있어요.",
       "news": [
         {
-          "headline": "Nvidia board talked to administration on Huang return day after removal: NYT",
-          "summary": "Yahoo Finance Senior Reporter Brooke DiPalma and Breaking Business News Reporter Jake Conley discuss New York Times reporting that Nvidia's (NVDA) board began talks with the Trump administration about bringing Jensen Huang back the day after his removal, days before chairman Harvey C. Jones said Huang would not return.",
+          "headline": "Nvidia faces uncertain future as Senate targets AI exports",
+          "summary": "The China business is already shrinking, and the pressure is rising.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=b628253de262cdd0ae601745149eb89e2abc678deebc74e0c5049e1041bcc4e0"
+          "url": "https://finnhub.io/api/news?id=42fbb2aafe0d5a131983c04ef0f9fd0fcdaac6739e78d7efa343f333ba02d365"
         },
         {
-          "headline": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
-          "summary": "Apple currently trades at a premium valuation, while Nvidia does not.",
+          "headline": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang.",
+          "summary": "Headlines coming from Huang's actions hurt Nvidia's stock weekly.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=1ca0d49a7bd8ef795f5046476f622e4b41af504edea3543b31bbcd8ff67b6799"
+          "url": "https://finnhub.io/api/news?id=d81d86ee700c429c6eee81e39f9a70af538b94e88d33680c276aff92c85f62ed"
         },
         {
-          "headline": "“I’m Taking the Under” on $1.6 Trillion of AI Capex, Says Marathon’s CEO. Nvidia Has the Most to Lose",
-          "summary": "Key TakeawaysBruce Richards, head of CVC Marathon, said he doesn’t think capital markets can fund $1. 6 trillion to $1.",
+          "headline": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
+          "summary": "U.S. Senators approved and sent a bipartisan package of artificial intelligence export restrictions to President Donald Trump on Monday.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=b74b6d7ee6a8c06e61ab8ce7001a1f9c5099259247e9d7f4b3943035370e7aac"
+          "url": "https://finnhub.io/api/news?id=4aea3c0fa7c251b26dd1899d4fc5f768eb195608ec46d2db102f2472e7a5331f"
         },
         {
-          "headline": "Michael Burry sees new risk for Nvidia and Oracle stock",
-          "summary": "The numbers look impressive today, but Burry is focused on what happens further down the road.",
+          "headline": "Congress Clears Sweeping AI Chip Curbs For China After Nvidia Scandal",
+          "summary": "U.S. Senators approved a bipartisan package of artificial intelligence export restrictions and sent the legislation to President Donald Trump on Monday.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=ee6d084a3b9dfff4ef773cdb8b3a70acc8ba7307204b9b903591307ab585cdac"
+          "url": "https://finnhub.io/api/news?id=40cfe920c169462d161fe8b5e943adcac50e7ef65f3b883db5036f7d3faf5f97"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Nvidia board talked to administration on Huang return day after removal: NYT / If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth / “I’m Taking the Under” on $1.6 Trillion of AI Capex, Says Marathon’s CEO. Nvidia Has the Most to Lose / Michael Burry sees new risk for Nvidia and Oracle stock",
+      "news_summary": "최근 뉴스 헤드라인: Nvidia faces uncertain future as Senate targets AI exports / The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang. / S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus / Congress Clears Sweeping AI Chip Curbs For China After Nvidia Scandal",
       "recommendation": {
         "symbol": "NVDA",
         "period": "2026-12-01",
@@ -47,40 +47,40 @@
       }
     },
     "INTC": {
-      "price": 58.8,
-      "change_pct": 0.3584,
-      "prev_close": 58.59,
+      "price": 59.2,
+      "change_pct": 0.6803,
+      "prev_close": 58.8,
       "pe_ttm": null,
       "week52_high": 142.35,
       "week52_low": 34.95,
-      "easy_explanation": "오늘 전일 대비 0.36% 올랐어요. 최근 1년 최저가~최고가 구간에서 22% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 0.68% 올랐어요. 최근 1년 최저가~최고가 구간에서 23% 지점에 있어요.",
       "news": [
         {
-          "headline": "Intel Stocks Fall 4.31% as GF Securities Cuts Target on PC Weakness",
-          "summary": "The cut follows Wells Fargo and Cantor Fitzgerald reductions this week and lands a day after Intel's 9% chip-rally gain.",
+          "headline": "3 Intel ETFs That Hold It Very Differently",
+          "summary": "You might like Intel for its chips and long history, but owning the stock on its own means carrying its company specific issues by yourself. Simply Wall St flags a volatile share price over the past 3 months compared to the US market. Holding Intel inside an exchange traded fund that also owns other businesses reduces how much that single risk can move your overall portfolio, and also limits how much Intel alone can lift it. Right now the story has fresh news. Intel’s chief executive says one...",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=fdfe5f36bc8e2d1d7a7d7f41b1a00bed7257665016fda4e4e55d1246ee7341d2"
+          "url": "https://finnhub.io/api/news?id=933742c588d95f48caaba77ad1d569d1d98316711abe80c11a3a2a31332fab2b"
         },
         {
-          "headline": "A 65-Year-Old Who Bought 1,000 Intel Shares at $36 Has Watched a Six-Month Slide Send It Down 57%. Here’s What’s Left of His $98,000 Gain",
-          "summary": "Intel handed one retiree a near six-figure paper gain, then took most of it back in just a few months. Soft guidance, a spooked chip sector, and one structural difference from AMD and NVIDIA explain the damage, and a January date may decide what comes next.",
+          "headline": "Glass Materials for Advanced Semiconductor Packaging Report 2027-2037: AI and HPC Demand Drives Shift to Glass Core Substrates and Interposers, Profiling Corning, Intel, AGC & 77 Other Key Players",
+          "summary": "Forecasts to 2037 cover glass area shipped, core-substrate shipments, interposer revenue and average selling prices by product, application, glass type and region.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"Glass Materials for Advanced Packaging: Global Market 2027-2037\" has been added to ResearchAndMarkets.com's offering. Global Glass Materials for Advanced Semiconductor Packaging Market Analysis and Forecasts, 2027-2037 The report provides a comprehensive analysis of glass materials as a core p",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=025427713ac7794ff0ebb52be2dde3022471870e81481b682654a9d72bb9a993"
+          "url": "https://finnhub.io/api/news?id=cb311272ae87f87a422d77077f40e48c626633de9352b403f84b1bf56af0309f"
         },
         {
-          "headline": "Is Intel Stock Still Telling You The Same Thing?",
-          "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+          "headline": "What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?",
+          "summary": "Intel (NasdaqGS: INTC) is facing a new class action lawsuit alleging investors were misled about slowing PC demand and data center supply constraints. The complaint also cites the impact of a major explosion at Intel’s Fab 28 facility in Israel, which plaintiffs link to revenue pressure and shipment disruption. On the same news cycle, Intel announced a sovereign AI security collaboration with Duality Technologies and Red Hat focused on regulated industry workloads. There is much more to...",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=618ad7f9a56a5cae35844060b83a16fb72815b5ca290ffece93f1bd2224963cc"
+          "url": "https://finnhub.io/api/news?id=36c3f843ddfd7d1bbe7727e413319a457698f1b695544747bb8e4a3c103cde33"
         },
         {
-          "headline": "Why Did Intel Stock Move?",
-          "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+          "headline": "Jim Cramer’s Intel exit leaves $95 share buyers down 38%",
+          "summary": "Intel sold $23 billion of new stock at $95 in August. The shares closed at $58.80 on Dec. 18, a week after Cramer called Intel his worst mistake.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=a2a502de3318e5272be28ae88c99ecf20a32d688f4e948abf9a640d73459474c"
+          "url": "https://finnhub.io/api/news?id=e1b2311c03c8720cae2bd70132eb6784b0ed0e32d044ef60feabac9444ad6c5c"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Intel Stocks Fall 4.31% as GF Securities Cuts Target on PC Weakness / A 65-Year-Old Who Bought 1,000 Intel Shares at $36 Has Watched a Six-Month Slide Send It Down 57%. Here’s What’s Left of His $98,000 Gain / Is Intel Stock Still Telling You The Same Thing? / Why Did Intel Stock Move?",
+      "news_summary": "최근 뉴스 헤드라인: 3 Intel ETFs That Hold It Very Differently / Glass Materials for Advanced Semiconductor Packaging Report 2027-2037: AI and HPC Demand Drives Shift to Glass Core Substrates and Interposers, Profiling Corning, Intel, AGC & 77 Other Key Players / What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption? / Jim Cramer’s Intel exit leaves $95 share buyers down 38%",
       "recommendation": {
         "symbol": "INTC",
         "period": "2026-12-01",
