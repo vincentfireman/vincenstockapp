@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-22 02:32",
+  "updated_at": "2026-12-23 01:01",
   "stocks": {
     "NVDA": {
-      "price": 141.44,
-      "change_pct": 0.1558,
-      "prev_close": 141.22,
-      "pe_ttm": 14.9798,
+      "price": 134.93,
+      "change_pct": -4.6027,
+      "prev_close": 141.44,
+      "pe_ttm": 15.0032,
       "week52_high": 243.37,
       "week52_low": 118.25,
-      "easy_explanation": "오늘 전일 대비 0.16% 올랐어요. PER은 15.0배로, 회사가 1년에 버는 돈의 15배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 19% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 4.60% 내렸어요. PER은 15.0배로, 회사가 1년에 버는 돈의 15배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 13% 지점에 있어요.",
       "news": [
         {
-          "headline": "Nvidia faces uncertain future as Senate targets AI exports",
-          "summary": "The China business is already shrinking, and the pressure is rising.",
+          "headline": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+          "summary": "Lawmakers tightened AI chip export controls while S&P Global cut the rating, leaving investors weighing China exposure, today, Dec. 22, 2026.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=42fbb2aafe0d5a131983c04ef0f9fd0fcdaac6739e78d7efa343f333ba02d365"
+          "url": "https://finnhub.io/api/news?id=7aa18655dd2c37f28ed20d31a3a2ffe9f77431fe5350ac23c94e7a8129c0bd60"
         },
         {
-          "headline": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang.",
-          "summary": "Headlines coming from Huang's actions hurt Nvidia's stock weekly.",
+          "headline": "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors",
+          "summary": "Tech stocks were hit hard Tuesday as Wall Street investors reacted to AI computer chips restrictions passed by Congress that sparked new tensions with China and a surprise credit downgrade for Nvidia.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=d81d86ee700c429c6eee81e39f9a70af538b94e88d33680c276aff92c85f62ed"
+          "url": "https://finnhub.io/api/news?id=c7f5d39357667154585859e3ae99810906038bf798acd68b58a5c3ab569f020a"
         },
         {
-          "headline": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
-          "summary": "U.S. Senators approved and sent a bipartisan package of artificial intelligence export restrictions to President Donald Trump on Monday.",
+          "headline": "US Equity Markets End Lower Amid Chipmaker Sell-Off After Export-Control Bill, Nvidia Rating Cut",
+          "summary": "US equity indexes ended lower Tuesday amid a sell-off in chipmakers after Congress sent export-contr",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=4aea3c0fa7c251b26dd1899d4fc5f768eb195608ec46d2db102f2472e7a5331f"
+          "url": "https://finnhub.io/api/news?id=68514802637e2d3ac3809e5990942b8acec78219a01c3c019ac25bc95d0d69fd"
         },
         {
-          "headline": "Congress Clears Sweeping AI Chip Curbs For China After Nvidia Scandal",
-          "summary": "U.S. Senators approved a bipartisan package of artificial intelligence export restrictions and sent the legislation to President Donald Trump on Monday.",
+          "headline": "Nvidia Export Rules Put These US AI Infrastructure Stocks On Watch",
+          "summary": "Geopolitics just crashed into the AI chip story, and Nvidia suddenly shares top billing with Congress, export rules and rare earths policy. That mix of scandal headlines and new controls on China can reshape how investors think about risk in AI hardware, cloud infrastructure and the broader semiconductor supply chain. This piece introduces three stocks exposed to those crosswinds and why their AI infrastructure roles might matter for your watchlist right now. The stocks in this article are...",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=40cfe920c169462d161fe8b5e943adcac50e7ef65f3b883db5036f7d3faf5f97"
+          "url": "https://finnhub.io/api/news?id=418d098cf68dd1e23841bb0e98ad2916eaddc4e8ddd5f8d5f4a720af65b471cb"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Nvidia faces uncertain future as Senate targets AI exports / The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang. / S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus / Congress Clears Sweeping AI Chip Curbs For China After Nvidia Scandal",
+      "news_summary": "최근 뉴스 헤드라인: Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules / Nasdaq tanks, Nvidia slides as new China chip export rules spook investors / US Equity Markets End Lower Amid Chipmaker Sell-Off After Export-Control Bill, Nvidia Rating Cut / Nvidia Export Rules Put These US AI Infrastructure Stocks On Watch",
       "recommendation": {
         "symbol": "NVDA",
         "period": "2026-12-01",
@@ -47,40 +47,40 @@
       }
     },
     "INTC": {
-      "price": 59.2,
-      "change_pct": 0.6803,
-      "prev_close": 58.8,
+      "price": 56.87,
+      "change_pct": -3.9358,
+      "prev_close": 59.2,
       "pe_ttm": null,
       "week52_high": 142.35,
       "week52_low": 34.95,
-      "easy_explanation": "오늘 전일 대비 0.68% 올랐어요. 최근 1년 최저가~최고가 구간에서 23% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 3.94% 내렸어요. 최근 1년 최저가~최고가 구간에서 20% 지점에 있어요.",
       "news": [
         {
-          "headline": "3 Intel ETFs That Hold It Very Differently",
-          "summary": "You might like Intel for its chips and long history, but owning the stock on its own means carrying its company specific issues by yourself. Simply Wall St flags a volatile share price over the past 3 months compared to the US market. Holding Intel inside an exchange traded fund that also owns other businesses reduces how much that single risk can move your overall portfolio, and also limits how much Intel alone can lift it. Right now the story has fresh news. Intel’s chief executive says one...",
+          "headline": "Intel (INTC) Declines More Than Market: Some Information for Investors",
+          "summary": "Intel (INTC) closed the most recent trading day at $56.86, moving 3.95% from the previous trading session.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=933742c588d95f48caaba77ad1d569d1d98316711abe80c11a3a2a31332fab2b"
+          "url": "https://finnhub.io/api/news?id=b49d5350ad52b8238592ca6b69dc7a57c51628cae846c4cd85a453fe22da5c8f"
         },
         {
-          "headline": "Glass Materials for Advanced Semiconductor Packaging Report 2027-2037: AI and HPC Demand Drives Shift to Glass Core Substrates and Interposers, Profiling Corning, Intel, AGC & 77 Other Key Players",
-          "summary": "Forecasts to 2037 cover glass area shipped, core-substrate shipments, interposer revenue and average selling prices by product, application, glass type and region.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"Glass Materials for Advanced Packaging: Global Market 2027-2037\" has been added to ResearchAndMarkets.com's offering. Global Glass Materials for Advanced Semiconductor Packaging Market Analysis and Forecasts, 2027-2037 The report provides a comprehensive analysis of glass materials as a core p",
+          "headline": "If You Put $5,000 Into Intel Stock Today, Here's What It Could Be Worth in 3 Years",
+          "summary": "The chipmaker may be well on its way to record annual sales, but its stock already looks expensive.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=cb311272ae87f87a422d77077f40e48c626633de9352b403f84b1bf56af0309f"
+          "url": "https://finnhub.io/api/news?id=ade9cc46ce369985595ca559b8f3c48f6953015b0574a0836f48b9d5ce28d92a"
         },
         {
-          "headline": "What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?",
-          "summary": "Intel (NasdaqGS: INTC) is facing a new class action lawsuit alleging investors were misled about slowing PC demand and data center supply constraints. The complaint also cites the impact of a major explosion at Intel’s Fab 28 facility in Israel, which plaintiffs link to revenue pressure and shipment disruption. On the same news cycle, Intel announced a sovereign AI security collaboration with Duality Technologies and Red Hat focused on regulated industry workloads. There is much more to...",
+          "headline": "Intel Eyes $22 Billion AI Chip Opportunity as Nvidia Stumbles",
+          "summary": "Chinese technology giants are turning to Intel as Nvidia faces mounting regulatory pressure.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=36c3f843ddfd7d1bbe7727e413319a457698f1b695544747bb8e4a3c103cde33"
+          "url": "https://finnhub.io/api/news?id=fc5596c7372200318a5e6421e4cb1488ed65e4c147ea06210057cda6ea18b4b9"
         },
         {
-          "headline": "Jim Cramer’s Intel exit leaves $95 share buyers down 38%",
-          "summary": "Intel sold $23 billion of new stock at $95 in August. The shares closed at $58.80 on Dec. 18, a week after Cramer called Intel his worst mistake.",
+          "headline": "Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses",
+          "summary": "ByteDance, Alibaba and Tencent are among the buyers",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=e1b2311c03c8720cae2bd70132eb6784b0ed0e32d044ef60feabac9444ad6c5c"
+          "url": "https://finnhub.io/api/news?id=0ae3a38592a83149f7d064fdbcdf34626d4ed1d61da27ca0b56b89c17ecdc146"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: 3 Intel ETFs That Hold It Very Differently / Glass Materials for Advanced Semiconductor Packaging Report 2027-2037: AI and HPC Demand Drives Shift to Glass Core Substrates and Interposers, Profiling Corning, Intel, AGC & 77 Other Key Players / What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption? / Jim Cramer’s Intel exit leaves $95 share buyers down 38%",
+      "news_summary": "최근 뉴스 헤드라인: Intel (INTC) Declines More Than Market: Some Information for Investors / If You Put $5,000 Into Intel Stock Today, Here's What It Could Be Worth in 3 Years / Intel Eyes $22 Billion AI Chip Opportunity as Nvidia Stumbles / Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses",
       "recommendation": {
         "symbol": "INTC",
         "period": "2026-12-01",
