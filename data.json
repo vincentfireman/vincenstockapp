@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-23 01:01",
+  "updated_at": "2026-12-24 01:09",
   "stocks": {
     "NVDA": {
-      "price": 134.93,
-      "change_pct": -4.6027,
-      "prev_close": 141.44,
-      "pe_ttm": 15.0032,
+      "price": 140.81,
+      "change_pct": 4.3578,
+      "prev_close": 134.93,
+      "pe_ttm": 14.3126,
       "week52_high": 243.37,
       "week52_low": 118.25,
-      "easy_explanation": "오늘 전일 대비 4.60% 내렸어요. PER은 15.0배로, 회사가 1년에 버는 돈의 15배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 13% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 4.36% 올랐어요. PER은 14.3배로, 회사가 1년에 버는 돈의 14배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 18% 지점에 있어요.",
       "news": [
         {
-          "headline": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
-          "summary": "Lawmakers tightened AI chip export controls while S&P Global cut the rating, leaving investors weighing China exposure, today, Dec. 22, 2026.",
+          "headline": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
+          "summary": "Taiwan faces its worst December in 26 years as US chip restrictions threaten Nvidia. Is another sell-off coming, or is this a buying opportunity?",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=7aa18655dd2c37f28ed20d31a3a2ffe9f77431fe5350ac23c94e7a8129c0bd60"
+          "url": "https://finnhub.io/api/news?id=598dfe29188a577d232f2995342719c005ac879bc101e5e76186422e685e58e9"
         },
         {
-          "headline": "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors",
-          "summary": "Tech stocks were hit hard Tuesday as Wall Street investors reacted to AI computer chips restrictions passed by Congress that sparked new tensions with China and a surprise credit downgrade for Nvidia.",
+          "headline": "Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’",
+          "summary": "Altimeter Capital has jumped back into Nvidia and CoreWeave, arguing that recent market turmoil has pushed their valuations into bargain territory, founder Brad Gerstner told CNBC in an interview.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c7f5d39357667154585859e3ae99810906038bf798acd68b58a5c3ab569f020a"
+          "url": "https://finnhub.io/api/news?id=1b575b6c0664781fa2f2a96ecde28ae6cfbec7da587a3811ad5500546f7ae0ae"
         },
         {
-          "headline": "US Equity Markets End Lower Amid Chipmaker Sell-Off After Export-Control Bill, Nvidia Rating Cut",
-          "summary": "US equity indexes ended lower Tuesday amid a sell-off in chipmakers after Congress sent export-contr",
+          "headline": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
+          "summary": "SPCX shares closed up 3% after rising as much as 6% intraday on Wednesday, driven by multiple catalysts.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=68514802637e2d3ac3809e5990942b8acec78219a01c3c019ac25bc95d0d69fd"
+          "url": "https://finnhub.io/api/news?id=f96c582627b705fe463c2c306737890be8b0ba18844bec655ba0ac51ea05bf83"
         },
         {
-          "headline": "Nvidia Export Rules Put These US AI Infrastructure Stocks On Watch",
-          "summary": "Geopolitics just crashed into the AI chip story, and Nvidia suddenly shares top billing with Congress, export rules and rare earths policy. That mix of scandal headlines and new controls on China can reshape how investors think about risk in AI hardware, cloud infrastructure and the broader semiconductor supply chain. This piece introduces three stocks exposed to those crosswinds and why their AI infrastructure roles might matter for your watchlist right now. The stocks in this article are...",
+          "headline": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
+          "summary": "The chipmaker's investments have helped sustain demand for its own hardware, but growing concerns over AI financing could force it to become more selective in 2027.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=418d098cf68dd1e23841bb0e98ad2916eaddc4e8ddd5f8d5f4a720af65b471cb"
+          "url": "https://finnhub.io/api/news?id=80a39fe61c236bcbb6e7f8c6a177464f44590991c9dc64f1dd20f95a837f0caf"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules / Nasdaq tanks, Nvidia slides as new China chip export rules spook investors / US Equity Markets End Lower Amid Chipmaker Sell-Off After Export-Control Bill, Nvidia Rating Cut / Nvidia Export Rules Put These US AI Infrastructure Stocks On Watch",
+      "news_summary": "최근 뉴스 헤드라인: Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia / Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’ / SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B / Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
       "recommendation": {
         "symbol": "NVDA",
         "period": "2026-12-01",
@@ -47,40 +47,40 @@
       }
     },
     "INTC": {
-      "price": 56.87,
-      "change_pct": -3.9358,
-      "prev_close": 59.2,
+      "price": 58,
+      "change_pct": 1.987,
+      "prev_close": 56.87,
       "pe_ttm": null,
       "week52_high": 142.35,
       "week52_low": 34.95,
-      "easy_explanation": "오늘 전일 대비 3.94% 내렸어요. 최근 1년 최저가~최고가 구간에서 20% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 1.99% 올랐어요. 최근 1년 최저가~최고가 구간에서 21% 지점에 있어요.",
       "news": [
         {
-          "headline": "Intel (INTC) Declines More Than Market: Some Information for Investors",
-          "summary": "Intel (INTC) closed the most recent trading day at $56.86, moving 3.95% from the previous trading session.",
+          "headline": "Is Too Much Of Your Money In Intel Stock?",
+          "summary": "Maybe you bought some Intel years ago, or got shares at work, and they grew into a big part of your savings. From a year ago to its June high, Intel's price rose almost four times over. It has since fallen about 60% from that high, so it is still up about 56% on the year. If you will soon retire and live on this money, the question is how many years of bills a fall could cost you.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=b49d5350ad52b8238592ca6b69dc7a57c51628cae846c4cd85a453fe22da5c8f"
+          "url": "https://finnhub.io/api/news?id=bfba7edcb8c3bd53073fa02f497bf0b5d6212227478f40c1cc76a9409eec811e"
         },
         {
-          "headline": "If You Put $5,000 Into Intel Stock Today, Here's What It Could Be Worth in 3 Years",
-          "summary": "The chipmaker may be well on its way to record annual sales, but its stock already looks expensive.",
+          "headline": "Why Tencent Fans Might Look At ETFs After Intel Chip News",
+          "summary": "If you own Tencent Holdings directly, you carry its specific risks on your own. Simply Wall St highlights that limits on how Tencent Holdings can return cash to investors could restrict its flexibility and reduce net profit. Buying an ETF that holds Tencent alongside many other businesses spreads that single company risk across a broader mix of enterprises, and spreads any upside too. Right now, Tencent is tied into proposed commitments for some of Intel’s new chips, part of a wider US$22b...",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=ade9cc46ce369985595ca559b8f3c48f6953015b0574a0836f48b9d5ce28d92a"
+          "url": "https://finnhub.io/api/news?id=71e4bb72fc06689e390217b88093760d6ec0e3110d24a8fa89bd43f8694340f0"
         },
         {
-          "headline": "Intel Eyes $22 Billion AI Chip Opportunity as Nvidia Stumbles",
-          "summary": "Chinese technology giants are turning to Intel as Nvidia faces mounting regulatory pressure.",
+          "headline": "“I Just Cannot Supply Enough”: Intel Is Up 52% in a Year. Take Profits, or Buy More?",
+          "summary": "Key TakeawaysIntel stock is up 54% in a year but 60% below its June 30 high. CEO Lip-Bu Tan says Intel can’t make enough chips, while a memory shortage is squeezing its PC business.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=fc5596c7372200318a5e6421e4cb1488ed65e4c147ea06210057cda6ea18b4b9"
+          "url": "https://finnhub.io/api/news?id=8e874bad4e6408e2f9fdf9e4b979f0923d26be6d4ec787b4fd983c90b5bb8eb6"
         },
         {
-          "headline": "Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses",
-          "summary": "ByteDance, Alibaba and Tencent are among the buyers",
+          "headline": "Can Intel's Tie-Up With Samsung Drive Growth in AI-Powered Networks?",
+          "summary": "INTC's Samsung partnership advances AI-powered network infrastructure, potentially boosting Xeon adoption and unlocking long-term growth opportunities.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=0ae3a38592a83149f7d064fdbcdf34626d4ed1d61da27ca0b56b89c17ecdc146"
+          "url": "https://finnhub.io/api/news?id=77b47d2c42292339d6b34bedf30165d373e786277c3a555e5b67331b40cc5fac"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Intel (INTC) Declines More Than Market: Some Information for Investors / If You Put $5,000 Into Intel Stock Today, Here's What It Could Be Worth in 3 Years / Intel Eyes $22 Billion AI Chip Opportunity as Nvidia Stumbles / Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses",
+      "news_summary": "최근 뉴스 헤드라인: Is Too Much Of Your Money In Intel Stock? / Why Tencent Fans Might Look At ETFs After Intel Chip News / “I Just Cannot Supply Enough”: Intel Is Up 52% in a Year. Take Profits, or Buy More? / Can Intel's Tie-Up With Samsung Drive Growth in AI-Powered Networks?",
       "recommendation": {
         "symbol": "INTC",
         "period": "2026-12-01",
