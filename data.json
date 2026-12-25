@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-24 01:09",
+  "updated_at": "2026-12-25 01:04",
   "stocks": {
     "NVDA": {
-      "price": 140.81,
-      "change_pct": 4.3578,
-      "prev_close": 134.93,
-      "pe_ttm": 14.3126,
+      "price": 141.83,
+      "change_pct": 0.7244,
+      "prev_close": 140.81,
+      "pe_ttm": 14.9364,
       "week52_high": 243.37,
       "week52_low": 118.25,
-      "easy_explanation": "오늘 전일 대비 4.36% 올랐어요. PER은 14.3배로, 회사가 1년에 버는 돈의 14배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 18% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 0.72% 올랐어요. PER은 14.9배로, 회사가 1년에 버는 돈의 15배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 19% 지점에 있어요.",
       "news": [
         {
-          "headline": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
-          "summary": "Taiwan faces its worst December in 26 years as US chip restrictions threaten Nvidia. Is another sell-off coming, or is this a buying opportunity?",
+          "headline": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+          "summary": "A report of potentially massive AI chip purchases by SpaceX has put Nvidia back in the spotlight as investors weigh surging demand against ongoing trade uncertainty.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=598dfe29188a577d232f2995342719c005ac879bc101e5e76186422e685e58e9"
+          "url": "https://finnhub.io/api/news?id=28aa2a2945607e7ae09526a039b044b5c2e1014a38e59c249dc80f64a1350014"
         },
         {
-          "headline": "Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’",
-          "summary": "Altimeter Capital has jumped back into Nvidia and CoreWeave, arguing that recent market turmoil has pushed their valuations into bargain territory, founder Brad Gerstner told CNBC in an interview.",
+          "headline": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.",
+          "summary": "Strong demand for artificial intelligence doesn't guarantee a good investment in every AI stock. Three ETFs that screen for cash flow and balance sheet strength could help.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=1b575b6c0664781fa2f2a96ecde28ae6cfbec7da587a3811ad5500546f7ae0ae"
+          "url": "https://finnhub.io/api/news?id=baf2690da064bd4a88add72a90013d37a48db3e52d30e5e33a9223816d5122ef"
         },
         {
-          "headline": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
-          "summary": "SPCX shares closed up 3% after rising as much as 6% intraday on Wednesday, driven by multiple catalysts.",
+          "headline": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
+          "summary": "One green session did not erase deeper doubts.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=f96c582627b705fe463c2c306737890be8b0ba18844bec655ba0ac51ea05bf83"
+          "url": "https://finnhub.io/api/news?id=48a0ec5abdde31c4a1374030ff126a89dc582dc5bd75475d6f5ad1c8ae2822e4"
         },
         {
-          "headline": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
-          "summary": "The chipmaker's investments have helped sustain demand for its own hardware, but growing concerns over AI financing could force it to become more selective in 2027.",
+          "headline": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+          "summary": "All the leading players work with this powerhouse tech stock.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=80a39fe61c236bcbb6e7f8c6a177464f44590991c9dc64f1dd20f95a837f0caf"
+          "url": "https://finnhub.io/api/news?id=ede991bfa043123e367fac4a43b58db673102f16199e2333946b161ea8b75f65"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia / Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’ / SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B / Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
+      "news_summary": "최근 뉴스 헤드라인: Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree / Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027. / Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning / Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
       "recommendation": {
         "symbol": "NVDA",
         "period": "2026-12-01",
@@ -47,40 +47,40 @@
       }
     },
     "INTC": {
-      "price": 58,
-      "change_pct": 1.987,
-      "prev_close": 56.87,
+      "price": 57.07,
+      "change_pct": -1.6034,
+      "prev_close": 58,
       "pe_ttm": null,
       "week52_high": 142.35,
       "week52_low": 34.95,
-      "easy_explanation": "오늘 전일 대비 1.99% 올랐어요. 최근 1년 최저가~최고가 구간에서 21% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 1.60% 내렸어요. 최근 1년 최저가~최고가 구간에서 21% 지점에 있어요.",
       "news": [
         {
-          "headline": "Is Too Much Of Your Money In Intel Stock?",
-          "summary": "Maybe you bought some Intel years ago, or got shares at work, and they grew into a big part of your savings. From a year ago to its June high, Intel's price rose almost four times over. It has since fallen about 60% from that high, so it is still up about 56% on the year. If you will soon retire and live on this money, the question is how many years of bills a fall could cost you.",
+          "headline": "Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver?",
+          "summary": "Intel moved 0.29% lower Thursday, with supply of its new Crescent Island chip looking like the tightest limit.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=bfba7edcb8c3bd53073fa02f497bf0b5d6212227478f40c1cc76a9409eec811e"
+          "url": "https://finnhub.io/api/news?id=0dc4fe53179034e7f2cdead80fd423a75a461a1930612b037d0640714bd05c9c"
         },
         {
-          "headline": "Why Tencent Fans Might Look At ETFs After Intel Chip News",
-          "summary": "If you own Tencent Holdings directly, you carry its specific risks on your own. Simply Wall St highlights that limits on how Tencent Holdings can return cash to investors could restrict its flexibility and reduce net profit. Buying an ETF that holds Tencent alongside many other businesses spreads that single company risk across a broader mix of enterprises, and spreads any upside too. Right now, Tencent is tied into proposed commitments for some of Intel’s new chips, part of a wider US$22b...",
+          "headline": "Can Intel's Upcoming D270 GPU Meet the Growing AI Inference Demand?",
+          "summary": "INTC targets growing AI inference demand with its upcoming D270 GPU launch, combining high memory capacity with impressive inference performance.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=71e4bb72fc06689e390217b88093760d6ec0e3110d24a8fa89bd43f8694340f0"
+          "url": "https://finnhub.io/api/news?id=cef6d2b6ce850df6abeee548eacd25424f90deeb84299bc66af1e9c67f04660e"
         },
         {
-          "headline": "“I Just Cannot Supply Enough”: Intel Is Up 52% in a Year. Take Profits, or Buy More?",
-          "summary": "Key TakeawaysIntel stock is up 54% in a year but 60% below its June 30 high. CEO Lip-Bu Tan says Intel can’t make enough chips, while a memory shortage is squeezing its PC business.",
+          "headline": "Intel Has 72% of Its Stock Portfolio in Mobileye Global. The Stock Has Tumbled 36% Since Sept. 30",
+          "summary": "Key TakeawaysIntel (INTC:NASDAQ)‘s 13F for the quarter ended Sept. 30 puts 72% of its $515 million of US stocks in Mobileye Global (MBLY:NASDAQ), and Mobileye has fallen 36% since then.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=8e874bad4e6408e2f9fdf9e4b979f0923d26be6d4ec787b4fd983c90b5bb8eb6"
+          "url": "https://finnhub.io/api/news?id=c8537245b4baf5b8495d1ef971756f97b6f3d6ee78253d7fd59a9134218d77db"
         },
         {
-          "headline": "Can Intel's Tie-Up With Samsung Drive Growth in AI-Powered Networks?",
-          "summary": "INTC's Samsung partnership advances AI-powered network infrastructure, potentially boosting Xeon adoption and unlocking long-term growth opportunities.",
+          "headline": "Chinese Tech Giants Reportedly Committed to Buy Over 2 Million of Intel's New Chips. Here's What I Think of the Stock Now.",
+          "summary": "How well the company's new AI chip sells in the U.S. could have a major effect on its sales in China.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=77b47d2c42292339d6b34bedf30165d373e786277c3a555e5b67331b40cc5fac"
+          "url": "https://finnhub.io/api/news?id=74666777afa0a8f573a385c0d6f04532fb1ca3ee52ec0c677bb39e19330cb35b"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Is Too Much Of Your Money In Intel Stock? / Why Tencent Fans Might Look At ETFs After Intel Chip News / “I Just Cannot Supply Enough”: Intel Is Up 52% in a Year. Take Profits, or Buy More? / Can Intel's Tie-Up With Samsung Drive Growth in AI-Powered Networks?",
+      "news_summary": "최근 뉴스 헤드라인: Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver? / Can Intel's Upcoming D270 GPU Meet the Growing AI Inference Demand? / Intel Has 72% of Its Stock Portfolio in Mobileye Global. The Stock Has Tumbled 36% Since Sept. 30 / Chinese Tech Giants Reportedly Committed to Buy Over 2 Million of Intel's New Chips. Here's What I Think of the Stock Now.",
       "recommendation": {
         "symbol": "INTC",
         "period": "2026-12-01",
