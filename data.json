@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-25 01:04",
+  "updated_at": "2026-12-26 00:54",
   "stocks": {
     "NVDA": {
       "price": 141.83,
       "change_pct": 0.7244,
       "prev_close": 140.81,
-      "pe_ttm": 14.9364,
+      "pe_ttm": 15.0446,
       "week52_high": 243.37,
       "week52_low": 118.25,
-      "easy_explanation": "오늘 전일 대비 0.72% 올랐어요. PER은 14.9배로, 회사가 1년에 버는 돈의 15배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 19% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 0.72% 올랐어요. PER은 15.0배로, 회사가 1년에 버는 돈의 15배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 19% 지점에 있어요.",
       "news": [
         {
-          "headline": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
-          "summary": "A report of potentially massive AI chip purchases by SpaceX has put Nvidia back in the spotlight as investors weigh surging demand against ongoing trade uncertainty.",
+          "headline": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+          "summary": "At 18.7 times projected earnings, this stock trades at a discount to its five-year average.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=28aa2a2945607e7ae09526a039b044b5c2e1014a38e59c249dc80f64a1350014"
+          "url": "https://finnhub.io/api/news?id=26120c41ee122ff708d63a6e65802a303767b440f772edd658f1e0b9c3b1a301"
         },
         {
-          "headline": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.",
-          "summary": "Strong demand for artificial intelligence doesn't guarantee a good investment in every AI stock. Three ETFs that screen for cash flow and balance sheet strength could help.",
+          "headline": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
+          "summary": "Nvidia stock is about 40% off its high.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=baf2690da064bd4a88add72a90013d37a48db3e52d30e5e33a9223816d5122ef"
+          "url": "https://finnhub.io/api/news?id=f2f287c487c04d08b89c88d9ce9293470e20c3b7ae11480403de77c3a64a585c"
         },
         {
-          "headline": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
-          "summary": "One green session did not erase deeper doubts.",
+          "headline": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
+          "summary": "AI infrastructure went from storyline to shopping list when reports suggested SpaceX may look to buy about US$250 billion of Nvidia chips in 2027, and that kind of headline can reset expectations around how large this buildout could be. Investors do not want to be flat footed if demand for processing power keeps stretching higher. This article walks through three large cap semiconductor stocks exposed to that story and how the news might matter to each one. The companies in focus below are...",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=48a0ec5abdde31c4a1374030ff126a89dc582dc5bd75475d6f5ad1c8ae2822e4"
+          "url": "https://finnhub.io/api/news?id=2bc7668e020799fa730db7f172efcf84d0f53117a16a4d8e2d85fc57f3eb8560"
         },
         {
-          "headline": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
-          "summary": "All the leading players work with this powerhouse tech stock.",
+          "headline": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia’s Tax Answers by Jan",
+          "summary": "Key TakeawaysMegaspeed is a Singapore cloud firm that bought $4. 8 billion of Nvidia chips from June 2024 to June 2025, according to a New York Times investigation.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=ede991bfa043123e367fac4a43b58db673102f16199e2333946b161ea8b75f65"
+          "url": "https://finnhub.io/api/news?id=a79d638bf7e06bd120c486f83ac8d57d35759fedce9d9dda713b07ba5b01e86e"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree / Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027. / Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning / Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+      "news_summary": "최근 뉴스 헤드라인: Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia) / Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History / 3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report / Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia’s Tax Answers by Jan",
       "recommendation": {
         "symbol": "NVDA",
         "period": "2026-12-01",
@@ -56,6 +56,12 @@
       "easy_explanation": "오늘 전일 대비 1.60% 내렸어요. 최근 1년 최저가~최고가 구간에서 21% 지점에 있어요.",
       "news": [
         {
+          "headline": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
+          "summary": "Both chipmakers just reported earnings, and both are riding the AI boom. One is flush with cash while the other can barely build fast enough to meet demand. Which strategy wins 2027, and what single event could change the verdict?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=8b3b166915f5f36e0e39ab115e10778ac621cee68e3c67b8f8310d8621be67fb"
+        },
+        {
           "headline": "Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver?",
           "summary": "Intel moved 0.29% lower Thursday, with supply of its new Crescent Island chip looking like the tightest limit.",
           "source": "Yahoo",
@@ -72,15 +78,9 @@
           "summary": "Key TakeawaysIntel (INTC:NASDAQ)‘s 13F for the quarter ended Sept. 30 puts 72% of its $515 million of US stocks in Mobileye Global (MBLY:NASDAQ), and Mobileye has fallen 36% since then.",
           "source": "Yahoo",
           "url": "https://finnhub.io/api/news?id=c8537245b4baf5b8495d1ef971756f97b6f3d6ee78253d7fd59a9134218d77db"
-        },
-        {
-          "headline": "Chinese Tech Giants Reportedly Committed to Buy Over 2 Million of Intel's New Chips. Here's What I Think of the Stock Now.",
-          "summary": "How well the company's new AI chip sells in the U.S. could have a major effect on its sales in China.",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=74666777afa0a8f573a385c0d6f04532fb1ca3ee52ec0c677bb39e19330cb35b"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver? / Can Intel's Upcoming D270 GPU Meet the Growing AI Inference Demand? / Intel Has 72% of Its Stock Portfolio in Mobileye Global. The Stock Has Tumbled 36% Since Sept. 30 / Chinese Tech Giants Reportedly Committed to Buy Over 2 Million of Intel's New Chips. Here's What I Think of the Stock Now.",
+      "news_summary": "최근 뉴스 헤드라인: The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash / Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver? / Can Intel's Upcoming D270 GPU Meet the Growing AI Inference Demand? / Intel Has 72% of Its Stock Portfolio in Mobileye Global. The Stock Has Tumbled 36% Since Sept. 30",
       "recommendation": {
         "symbol": "INTC",
         "period": "2026-12-01",
