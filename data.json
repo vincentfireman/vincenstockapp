@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-26 00:54",
+  "updated_at": "2026-12-29 03:28",
   "stocks": {
     "NVDA": {
-      "price": 141.83,
-      "change_pct": 0.7244,
-      "prev_close": 140.81,
+      "price": 141.85,
+      "change_pct": 0.0141,
+      "prev_close": 141.83,
       "pe_ttm": 15.0446,
       "week52_high": 243.37,
       "week52_low": 118.25,
-      "easy_explanation": "오늘 전일 대비 0.72% 올랐어요. PER은 15.0배로, 회사가 1년에 버는 돈의 15배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 19% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 0.01% 올랐어요. PER은 15.0배로, 회사가 1년에 버는 돈의 15배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 19% 지점에 있어요.",
       "news": [
         {
-          "headline": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
-          "summary": "At 18.7 times projected earnings, this stock trades at a discount to its five-year average.",
+          "headline": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
+          "summary": "A new breakthrough from Anthropic suggests artificial intelligence (AI) could undermine the very competitive advantage that helped Nvidia become a multi-trillion-dollar company.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=26120c41ee122ff708d63a6e65802a303767b440f772edd658f1e0b9c3b1a301"
+          "url": "https://finnhub.io/api/news?id=0f145c0028b76ab7eb4d83ee22a6690f38acb5673e33912757e84ee207d3dec9"
         },
         {
-          "headline": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
-          "summary": "Nvidia stock is about 40% off its high.",
+          "headline": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage —  BE, NVDA, ASML, AAPL, IONQ In Focus",
+          "summary": "President Donald Trump on Monday directed targeted military strikes against Cuba",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=f2f287c487c04d08b89c88d9ce9293470e20c3b7ae11480403de77c3a64a585c"
+          "url": "https://finnhub.io/api/news?id=1ea6c5e4fe6da38763cf8e7405a7663d7fa03517a3c32ff58dc6ec143811c5ce"
         },
         {
-          "headline": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
-          "summary": "AI infrastructure went from storyline to shopping list when reports suggested SpaceX may look to buy about US$250 billion of Nvidia chips in 2027, and that kind of headline can reset expectations around how large this buildout could be. Investors do not want to be flat footed if demand for processing power keeps stretching higher. This article walks through three large cap semiconductor stocks exposed to that story and how the news might matter to each one. The companies in focus below are...",
+          "headline": "Hive chairman says strong results get lost when Bitcoin and Nvidia fall",
+          "summary": "Hive’s Frank Holmes says Bitcoin and Nvidia moves can outweigh strong results, while its AI cloud business keeps growing.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=2bc7668e020799fa730db7f172efcf84d0f53117a16a4d8e2d85fc57f3eb8560"
+          "url": "https://finnhub.io/api/news?id=77ed0f44f3a9d0be518d87f6d1b1bde94f3dc3d82bb7480549a43a56a17f60d7"
         },
         {
-          "headline": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia’s Tax Answers by Jan",
-          "summary": "Key TakeawaysMegaspeed is a Singapore cloud firm that bought $4. 8 billion of Nvidia chips from June 2024 to June 2025, according to a New York Times investigation.",
+          "headline": "Would Warren Buffett Buy Nvidia Right Now?",
+          "summary": "Nvidia stock looks cheap right now. Would Buffett be a buyer?",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=a79d638bf7e06bd120c486f83ac8d57d35759fedce9d9dda713b07ba5b01e86e"
+          "url": "https://finnhub.io/api/news?id=af83ddb672376ad2362ec9bf969a191a6bc0e55863e4b0c685d5ba558e8ecd64"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia) / Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History / 3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report / Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia’s Tax Answers by Jan",
+      "news_summary": "최근 뉴스 헤드라인: Did Anthropic Just Say \"Checkmate\" to Nvidia? / S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage —  BE, NVDA, ASML, AAPL, IONQ In Focus / Hive chairman says strong results get lost when Bitcoin and Nvidia fall / Would Warren Buffett Buy Nvidia Right Now?",
       "recommendation": {
         "symbol": "NVDA",
         "period": "2026-12-01",
@@ -47,40 +47,40 @@
       }
     },
     "INTC": {
-      "price": 57.07,
-      "change_pct": -1.6034,
-      "prev_close": 58,
+      "price": 58.44,
+      "change_pct": 2.4006,
+      "prev_close": 57.07,
       "pe_ttm": null,
       "week52_high": 142.35,
       "week52_low": 34.95,
-      "easy_explanation": "오늘 전일 대비 1.60% 내렸어요. 최근 1년 최저가~최고가 구간에서 21% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 2.40% 올랐어요. 최근 1년 최저가~최고가 구간에서 22% 지점에 있어요.",
       "news": [
         {
-          "headline": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
-          "summary": "Both chipmakers just reported earnings, and both are riding the AI boom. One is flush with cash while the other can barely build fast enough to meet demand. Which strategy wins 2027, and what single event could change the verdict?",
+          "headline": "Intel's Data Center Sales Jumped 78%, but Its Forecast Points Lower",
+          "summary": "Shares fall 2.68% to $55.54 premarket as chip companies slip ahead of new U.S. export rules.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=8b3b166915f5f36e0e39ab115e10778ac621cee68e3c67b8f8310d8621be67fb"
+          "url": "https://finnhub.io/api/news?id=545859deee1c6116f4c5e41d1b951d8d4159d6bd3c4d8c4181366d2b9d499f74"
         },
         {
-          "headline": "Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver?",
-          "summary": "Intel moved 0.29% lower Thursday, with supply of its new Crescent Island chip looking like the tightest limit.",
+          "headline": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
+          "summary": "With tougher U.S. chip export restrictions to China set to take effect January 1, shares of Nvidia (NVDA), Intel (INTC), Strategy (MSTR), Coinbase (COIN), Robinhood (HOOD), Carnival (CCL), Royal Caribbean (RCL), and United Airlines (UAL) are sliding while MP Materials (MP) surges on rare earth fears — putting the year-end Santa Claus rally at risk.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=0dc4fe53179034e7f2cdead80fd423a75a461a1930612b037d0640714bd05c9c"
+          "url": "https://finnhub.io/api/news?id=9574527e6d40b3b1b72f8f181af5fbfee3b9f6c5c0af0a8822f3658ad335f8d3"
         },
         {
-          "headline": "Can Intel's Upcoming D270 GPU Meet the Growing AI Inference Demand?",
-          "summary": "INTC targets growing AI inference demand with its upcoming D270 GPU launch, combining high memory capacity with impressive inference performance.",
+          "headline": "US Stocks Fall In Morning Trade –  NVDA, INTC, USAR, CRML Shares In Focus Amid Chip Export Control, Cuba Strike",
+          "summary": "Semiconductor stocks came under pressure on Monday after President Donald Trump said he would allow the chip export control bill to become a law, while rare earth stocks extended gains amid concerns over Chinese retaliation.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=cef6d2b6ce850df6abeee548eacd25424f90deeb84299bc66af1e9c67f04660e"
+          "url": "https://finnhub.io/api/news?id=dab0772530e7984283932718d81585518cde9d516350275ffef1527103507005"
         },
         {
-          "headline": "Intel Has 72% of Its Stock Portfolio in Mobileye Global. The Stock Has Tumbled 36% Since Sept. 30",
-          "summary": "Key TakeawaysIntel (INTC:NASDAQ)‘s 13F for the quarter ended Sept. 30 puts 72% of its $515 million of US stocks in Mobileye Global (MBLY:NASDAQ), and Mobileye has fallen 36% since then.",
+          "headline": "Intel’s New AI Chip Has 2 Million China Orders—Here’s What Actually Matters",
+          "summary": "Reports of a massive Chinese appetite for Intel's newest inference chip have lit up the stock, but not one of those orders is confirmed. Several hurdles stand between the hype and a triple-digit share price in 2027.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c8537245b4baf5b8495d1ef971756f97b6f3d6ee78253d7fd59a9134218d77db"
+          "url": "https://finnhub.io/api/news?id=fb78c7d3642e2e4c81bbc119345ec6f79f9d849c54c5661030302d26f5c43402"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash / Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver? / Can Intel's Upcoming D270 GPU Meet the Growing AI Inference Demand? / Intel Has 72% of Its Stock Portfolio in Mobileye Global. The Stock Has Tumbled 36% Since Sept. 30",
+      "news_summary": "최근 뉴스 헤드라인: Intel's Data Center Sales Jumped 78%, but Its Forecast Points Lower / Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly' / US Stocks Fall In Morning Trade –  NVDA, INTC, USAR, CRML Shares In Focus Amid Chip Export Control, Cuba Strike / Intel’s New AI Chip Has 2 Million China Orders—Here’s What Actually Matters",
       "recommendation": {
         "symbol": "INTC",
         "period": "2026-12-01",
