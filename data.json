@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-29 03:28",
+  "updated_at": "2026-12-30 01:45",
   "stocks": {
     "NVDA": {
-      "price": 141.85,
-      "change_pct": 0.0141,
-      "prev_close": 141.83,
-      "pe_ttm": 15.0446,
+      "price": 140.11,
+      "change_pct": -1.2266,
+      "prev_close": 141.85,
+      "pe_ttm": 15.0467,
       "week52_high": 243.37,
       "week52_low": 118.25,
-      "easy_explanation": "오늘 전일 대비 0.01% 올랐어요. PER은 15.0배로, 회사가 1년에 버는 돈의 15배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 19% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 1.23% 내렸어요. PER은 15.0배로, 회사가 1년에 버는 돈의 15배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 17% 지점에 있어요.",
       "news": [
         {
-          "headline": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
-          "summary": "A new breakthrough from Anthropic suggests artificial intelligence (AI) could undermine the very competitive advantage that helped Nvidia become a multi-trillion-dollar company.",
+          "headline": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027",
+          "summary": "AMD is the safer pick while Nvidia has more upside potential.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=0f145c0028b76ab7eb4d83ee22a6690f38acb5673e33912757e84ee207d3dec9"
+          "url": "https://finnhub.io/api/news?id=b997ef4e6645a4c5afc63222fda38877bc49a8e68f4eec9989cc4e5346c9663c"
         },
         {
-          "headline": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage —  BE, NVDA, ASML, AAPL, IONQ In Focus",
-          "summary": "President Donald Trump on Monday directed targeted military strikes against Cuba",
+          "headline": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
+          "summary": "Wall Street expects a sharp earnings recovery for the $2.6 billion data center company in 2027.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=1ea6c5e4fe6da38763cf8e7405a7663d7fa03517a3c32ff58dc6ec143811c5ce"
+          "url": "https://finnhub.io/api/news?id=4931dd9c512b7535eaac7af083d4c5edfd8f193a9325593891bef4558994b18e"
         },
         {
-          "headline": "Hive chairman says strong results get lost when Bitcoin and Nvidia fall",
-          "summary": "Hive’s Frank Holmes says Bitcoin and Nvidia moves can outweigh strong results, while its AI cloud business keeps growing.",
+          "headline": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
+          "summary": "The S&P 500 and Nasdaq 100 dropped for the second straight session amid thin year-end trading volumes.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=77ed0f44f3a9d0be518d87f6d1b1bde94f3dc3d82bb7480549a43a56a17f60d7"
+          "url": "https://finnhub.io/api/news?id=aa433dac53d0e45b9d02403ef65d020b4866aa189f42e0534dcc08a41b88ee14"
         },
         {
-          "headline": "Would Warren Buffett Buy Nvidia Right Now?",
-          "summary": "Nvidia stock looks cheap right now. Would Buffett be a buyer?",
+          "headline": "Nvidia Will Sell Only to “Highly Trusted American Partners,” per Brad Gerstner. Everyone Else Rents. So What Happens to Margins?",
+          "summary": "Key TakeawaysNvidia (NVDA) could shift toward renting chips while continuing to sell hardware to trusted American partners, according to Brad Gerstner. Hyperscalers accounted for approximately 56% of Nvidia’s October-quarter data center revenue.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=af83ddb672376ad2362ec9bf969a191a6bc0e55863e4b0c685d5ba558e8ecd64"
+          "url": "https://finnhub.io/api/news?id=cbc708ba43931df810cb23b4e9369892fcb48273f3d54804bcba491346fea2ec"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Did Anthropic Just Say \"Checkmate\" to Nvidia? / S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage —  BE, NVDA, ASML, AAPL, IONQ In Focus / Hive chairman says strong results get lost when Bitcoin and Nvidia fall / Would Warren Buffett Buy Nvidia Right Now?",
+      "news_summary": "최근 뉴스 헤드라인: AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027 / $2.6 billion AI stock with Nvidia ties rebounds from 11% plunge / S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus / Nvidia Will Sell Only to “Highly Trusted American Partners,” per Brad Gerstner. Everyone Else Rents. So What Happens to Margins?",
       "recommendation": {
         "symbol": "NVDA",
         "period": "2026-12-01",
@@ -47,40 +47,40 @@
       }
     },
     "INTC": {
-      "price": 58.44,
-      "change_pct": 2.4006,
-      "prev_close": 57.07,
+      "price": 57.5,
+      "change_pct": -1.6085,
+      "prev_close": 58.44,
       "pe_ttm": null,
       "week52_high": 142.35,
-      "week52_low": 34.95,
-      "easy_explanation": "오늘 전일 대비 2.40% 올랐어요. 최근 1년 최저가~최고가 구간에서 22% 지점에 있어요.",
+      "week52_low": 35.82,
+      "easy_explanation": "오늘 전일 대비 1.61% 내렸어요. 최근 1년 최저가~최고가 구간에서 20% 지점에 있어요.",
       "news": [
         {
-          "headline": "Intel's Data Center Sales Jumped 78%, but Its Forecast Points Lower",
-          "summary": "Shares fall 2.68% to $55.54 premarket as chip companies slip ahead of new U.S. export rules.",
+          "headline": "Intel (INTC) Suffers a Larger Drop Than the General Market: Key Insights",
+          "summary": "Intel (INTC) reached $57.5 at the closing of the latest trading day, reflecting a -1.61% change compared to its last close.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=545859deee1c6116f4c5e41d1b951d8d4159d6bd3c4d8c4181366d2b9d499f74"
+          "url": "https://finnhub.io/api/news?id=bf2e3b824892b76fe66362893b03eb08f927d7270ce3d228dbe32bc8af4c6476"
         },
         {
-          "headline": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
-          "summary": "With tougher U.S. chip export restrictions to China set to take effect January 1, shares of Nvidia (NVDA), Intel (INTC), Strategy (MSTR), Coinbase (COIN), Robinhood (HOOD), Carnival (CCL), Royal Caribbean (RCL), and United Airlines (UAL) are sliding while MP Materials (MP) surges on rare earth fears — putting the year-end Santa Claus rally at risk.",
+          "headline": "Why Intel could be 'the most important American company' if China moves on Taiwan",
+          "summary": "Yahoo Finance's Brian Sozzi and his panel of experts weigh in on Taiwan and the potential risks to chip supply chains and the market should a conflict with China emerge. Today's panel includes Laura Rippy, Alumni Ventures Managing Partner; Daniel Newman, Futurum CEO; and Mark DeCambre, MarketWatch Editor-in-Chief.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=9574527e6d40b3b1b72f8f181af5fbfee3b9f6c5c0af0a8822f3658ad335f8d3"
+          "url": "https://finnhub.io/api/news?id=979cbd2935ec30096f200aba57b8cadf8a935ad1476e619d51a3036ae81c9de2"
         },
         {
-          "headline": "US Stocks Fall In Morning Trade –  NVDA, INTC, USAR, CRML Shares In Focus Amid Chip Export Control, Cuba Strike",
-          "summary": "Semiconductor stocks came under pressure on Monday after President Donald Trump said he would allow the chip export control bill to become a law, while rare earth stocks extended gains amid concerns over Chinese retaliation.",
+          "headline": "CBRS Cloud Business Fuels Revenue Growth: Can It Outpace INTC & NVDA?",
+          "summary": "Cerebras Systems posts record Q3 core cloud and other services revenue and is adding data center capacity to meet rising demand for AI inference.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=dab0772530e7984283932718d81585518cde9d516350275ffef1527103507005"
+          "url": "https://finnhub.io/api/news?id=a35012d2255b92f0cbe94ffb122ba79bcb9854020403d3d77c15ac34f93c9465"
         },
         {
-          "headline": "Intel’s New AI Chip Has 2 Million China Orders—Here’s What Actually Matters",
-          "summary": "Reports of a massive Chinese appetite for Intel's newest inference chip have lit up the stock, but not one of those orders is confirmed. Several hurdles stand between the hype and a triple-digit share price in 2027.",
+          "headline": "Intel's Cash Can Outlast A Year-Long PC Slump",
+          "summary": "Intel stock has lost about half its value since late September, and the fear now is a PC slump that lasts all of 2027. That would hurt, because PC chips are still Intel's biggest business. But Intel holds more cash than debt, so a long slump looks like a cost it can pay, not a threat to the company. The catch is that the cost would land in a year when Intel already expects to spend more cash than it takes in.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=fb78c7d3642e2e4c81bbc119345ec6f79f9d849c54c5661030302d26f5c43402"
+          "url": "https://finnhub.io/api/news?id=db3fedb42d6e7e4b2485be05fa37adf4a31f7bee2c1d4f6aee770b32b353a233"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Intel's Data Center Sales Jumped 78%, but Its Forecast Points Lower / Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly' / US Stocks Fall In Morning Trade –  NVDA, INTC, USAR, CRML Shares In Focus Amid Chip Export Control, Cuba Strike / Intel’s New AI Chip Has 2 Million China Orders—Here’s What Actually Matters",
+      "news_summary": "최근 뉴스 헤드라인: Intel (INTC) Suffers a Larger Drop Than the General Market: Key Insights / Why Intel could be 'the most important American company' if China moves on Taiwan / CBRS Cloud Business Fuels Revenue Growth: Can It Outpace INTC & NVDA? / Intel's Cash Can Outlast A Year-Long PC Slump",
       "recommendation": {
         "symbol": "INTC",
         "period": "2026-12-01",
