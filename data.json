@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-30 01:45",
+  "updated_at": "2026-12-31 01:29",
   "stocks": {
     "NVDA": {
-      "price": 140.11,
-      "change_pct": -1.2266,
-      "prev_close": 141.85,
-      "pe_ttm": 15.0467,
+      "price": 136.67,
+      "change_pct": -2.4552,
+      "prev_close": 140.11,
+      "pe_ttm": 14.8621,
       "week52_high": 243.37,
       "week52_low": 118.25,
-      "easy_explanation": "오늘 전일 대비 1.23% 내렸어요. PER은 15.0배로, 회사가 1년에 버는 돈의 15배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 17% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 2.46% 내렸어요. PER은 14.9배로, 회사가 1년에 버는 돈의 15배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 15% 지점에 있어요.",
       "news": [
         {
-          "headline": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027",
-          "summary": "AMD is the safer pick while Nvidia has more upside potential.",
+          "headline": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
+          "summary": "Minutes from the Federal Reserve’s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=b997ef4e6645a4c5afc63222fda38877bc49a8e68f4eec9989cc4e5346c9663c"
+          "url": "https://finnhub.io/api/news?id=e1b005e9f058aae1720fd0de3e1f14d597f39e49ebb9eb6efe5fe83996f59be7"
         },
         {
-          "headline": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
-          "summary": "Wall Street expects a sharp earnings recovery for the $2.6 billion data center company in 2027.",
+          "headline": "Google Could Match Nvidia's AI Chip Production in 2027",
+          "summary": "Some of Nvidia's biggest customers are exploring alternatives to its AI processors.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=4931dd9c512b7535eaac7af083d4c5edfd8f193a9325593891bef4558994b18e"
+          "url": "https://finnhub.io/api/news?id=96259c04d275d1b48b344965929e3c1c2f17cd63a65ee6c0cd3e3a0d5507c71e"
         },
         {
-          "headline": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
-          "summary": "The S&P 500 and Nasdaq 100 dropped for the second straight session amid thin year-end trading volumes.",
+          "headline": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
+          "summary": "Investors Are Betting Big on These 5 Tech Stocks for a 2027 Comeback",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=aa433dac53d0e45b9d02403ef65d020b4866aa189f42e0534dcc08a41b88ee14"
+          "url": "https://finnhub.io/api/news?id=2b0e6f2d1f5bc863d7f37c6716196b4e9739b0251d2c61e5520089a173d9fd85"
         },
         {
-          "headline": "Nvidia Will Sell Only to “Highly Trusted American Partners,” per Brad Gerstner. Everyone Else Rents. So What Happens to Margins?",
-          "summary": "Key TakeawaysNvidia (NVDA) could shift toward renting chips while continuing to sell hardware to trusted American partners, according to Brad Gerstner. Hyperscalers accounted for approximately 56% of Nvidia’s October-quarter data center revenue.",
+          "headline": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
+          "summary": "Google's expanding chip business could reshape Nvidia's pricing power.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=cbc708ba43931df810cb23b4e9369892fcb48273f3d54804bcba491346fea2ec"
+          "url": "https://finnhub.io/api/news?id=47f5989e64997e2f4bd63972fdc4ed2d1f9c7c741fdfa0b77c9a5e7fc03de7f3"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027 / $2.6 billion AI stock with Nvidia ties rebounds from 11% plunge / S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus / Nvidia Will Sell Only to “Highly Trusted American Partners,” per Brad Gerstner. Everyone Else Rents. So What Happens to Margins?",
+      "news_summary": "최근 뉴스 헤드라인: S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus / Google Could Match Nvidia's AI Chip Production in 2027 / Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders / Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
       "recommendation": {
         "symbol": "NVDA",
         "period": "2026-12-01",
@@ -47,40 +47,40 @@
       }
     },
     "INTC": {
-      "price": 57.5,
-      "change_pct": -1.6085,
-      "prev_close": 58.44,
+      "price": 56.57,
+      "change_pct": -1.6174,
+      "prev_close": 57.5,
       "pe_ttm": null,
       "week52_high": 142.35,
       "week52_low": 35.82,
-      "easy_explanation": "오늘 전일 대비 1.61% 내렸어요. 최근 1년 최저가~최고가 구간에서 20% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 1.62% 내렸어요. 최근 1년 최저가~최고가 구간에서 19% 지점에 있어요.",
       "news": [
         {
-          "headline": "Intel (INTC) Suffers a Larger Drop Than the General Market: Key Insights",
-          "summary": "Intel (INTC) reached $57.5 at the closing of the latest trading day, reflecting a -1.61% change compared to its last close.",
+          "headline": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
+          "summary": "Minutes from the Federal Reserve’s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=bf2e3b824892b76fe66362893b03eb08f927d7270ce3d228dbe32bc8af4c6476"
+          "url": "https://finnhub.io/api/news?id=e1b005e9f058aae1720fd0de3e1f14d597f39e49ebb9eb6efe5fe83996f59be7"
         },
         {
-          "headline": "Why Intel could be 'the most important American company' if China moves on Taiwan",
-          "summary": "Yahoo Finance's Brian Sozzi and his panel of experts weigh in on Taiwan and the potential risks to chip supply chains and the market should a conflict with China emerge. Today's panel includes Laura Rippy, Alumni Ventures Managing Partner; Daniel Newman, Futurum CEO; and Mark DeCambre, MarketWatch Editor-in-Chief.",
+          "headline": "Intel Eyes New CPU Bet as It Looks to Strengthen Data Center Business",
+          "summary": "Intel Could Make Strategic Investment in Little-Known Chip Startup RosaicLabs",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=979cbd2935ec30096f200aba57b8cadf8a935ad1476e619d51a3036ae81c9de2"
+          "url": "https://finnhub.io/api/news?id=3bcdc34f7254987ae711c7602a1196f958ff2bd7e4d7fb9cc8fabbc51daacded"
         },
         {
-          "headline": "CBRS Cloud Business Fuels Revenue Growth: Can It Outpace INTC & NVDA?",
-          "summary": "Cerebras Systems posts record Q3 core cloud and other services revenue and is adding data center capacity to meet rising demand for AI inference.",
+          "headline": "Intel (INTC) Has Fallen 53% Since September. Did Billionaires Buy the Top?",
+          "summary": "Intel Corporation (NASDAQ:INTC) ranks sixth on our list of Billionaires Quietly Loaded Up on These 10 Stocks Before the Sell-Off. On the surface, the third quarter of 2026 painted a perfect picture of the market. The stocks saw near-record highs, and the spending on AI was still growing. Then the buzz started to go down. […]",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=a35012d2255b92f0cbe94ffb122ba79bcb9854020403d3d77c15ac34f93c9465"
+          "url": "https://finnhub.io/api/news?id=8b7b716fc54b85b348b5158c1a56034ae33107654d64e50ea443998c2651470a"
         },
         {
-          "headline": "Intel's Cash Can Outlast A Year-Long PC Slump",
-          "summary": "Intel stock has lost about half its value since late September, and the fear now is a PC slump that lasts all of 2027. That would hurt, because PC chips are still Intel's biggest business. But Intel holds more cash than debt, so a long slump looks like a cost it can pay, not a threat to the company. The catch is that the cost would land in a year when Intel already expects to spend more cash than it takes in.",
+          "headline": "Missed Intel (INTC)'s Run? What Holders Had To Believe",
+          "summary": "If you had bought Intel on 29 December 2025 and simply left it alone, the outcome today looks very different from what the debate back then implied. Investors who held Intel over the past year are up 54.2%, including dividends. Early buyers were weighing an aggressive turnaround story against worries about organizational complexity, AI execution and modest analyst growth assumptions. The real question now is which of those original concerns still matters most for the next decision you face on...",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=db3fedb42d6e7e4b2485be05fa37adf4a31f7bee2c1d4f6aee770b32b353a233"
+          "url": "https://finnhub.io/api/news?id=14f24365126cb4fcf59c782321e8deaa13f7b108208408d2b21f540138331fa6"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Intel (INTC) Suffers a Larger Drop Than the General Market: Key Insights / Why Intel could be 'the most important American company' if China moves on Taiwan / CBRS Cloud Business Fuels Revenue Growth: Can It Outpace INTC & NVDA? / Intel's Cash Can Outlast A Year-Long PC Slump",
+      "news_summary": "최근 뉴스 헤드라인: S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus / Intel Eyes New CPU Bet as It Looks to Strengthen Data Center Business / Intel (INTC) Has Fallen 53% Since September. Did Billionaires Buy the Top? / Missed Intel (INTC)'s Run? What Holders Had To Believe",
       "recommendation": {
         "symbol": "INTC",
         "period": "2026-12-01",
