@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-31 01:29",
+  "updated_at": "2027-01-01 01:47",
   "stocks": {
     "NVDA": {
-      "price": 136.67,
-      "change_pct": -2.4552,
-      "prev_close": 140.11,
-      "pe_ttm": 14.8621,
+      "price": 134.85,
+      "change_pct": -1.3317,
+      "prev_close": 136.67,
+      "pe_ttm": 14.4972,
       "week52_high": 243.37,
       "week52_low": 118.25,
-      "easy_explanation": "오늘 전일 대비 2.46% 내렸어요. PER은 14.9배로, 회사가 1년에 버는 돈의 15배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 15% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 1.33% 내렸어요. PER은 14.5배로, 회사가 1년에 버는 돈의 14배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 13% 지점에 있어요.",
       "news": [
         {
-          "headline": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
-          "summary": "Minutes from the Federal Reserve’s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027.",
+          "headline": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+          "summary": "Space Exploration Technologies is getting the chips it needs at a critical time in its AI data center infrastructure expansion.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=e1b005e9f058aae1720fd0de3e1f14d597f39e49ebb9eb6efe5fe83996f59be7"
+          "url": "https://finnhub.io/api/news?id=6a58ff03d32a44b8ebc68b39aad06f0f003f05f522fed4a073ac86e6e1b9aa32"
         },
         {
-          "headline": "Google Could Match Nvidia's AI Chip Production in 2027",
-          "summary": "Some of Nvidia's biggest customers are exploring alternatives to its AI processors.",
+          "headline": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
+          "summary": "Nvidia could spring a big surprise in the New Year.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=96259c04d275d1b48b344965929e3c1c2f17cd63a65ee6c0cd3e3a0d5507c71e"
+          "url": "https://finnhub.io/api/news?id=1bc0c4ba0a77ebd6f87cd70577670d046bbbd8c554cbce06e6dd522eaa801e9d"
         },
         {
-          "headline": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
-          "summary": "Investors Are Betting Big on These 5 Tech Stocks for a 2027 Comeback",
+          "headline": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
+          "summary": "Today, Dec. 31, 2026, Nvidia shares slid as investors weighed semiconductor chip export-compliance scrutiny.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=2b0e6f2d1f5bc863d7f37c6716196b4e9739b0251d2c61e5520089a173d9fd85"
+          "url": "https://finnhub.io/api/news?id=ff72043794762ca1ad8e43805f302bd917eac7c19bd5cad44e2dab291d6e0ca6"
         },
         {
-          "headline": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
-          "summary": "Google's expanding chip business could reshape Nvidia's pricing power.",
+          "headline": "Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note",
+          "summary": "Nvidia (NVDA) reached $134.92 at the closing of the latest trading day, reflecting a -1.28% change compared to its last close.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=47f5989e64997e2f4bd63972fdc4ed2d1f9c7c741fdfa0b77c9a5e7fc03de7f3"
+          "url": "https://finnhub.io/api/news?id=eb1f29aff3c01f2396325e2a4912af0aae2f7b1d1182fc80cfeedfa1fc2855a3"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus / Google Could Match Nvidia's AI Chip Production in 2027 / Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders / Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
+      "news_summary": "최근 뉴스 헤드라인: SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock? / Prediction: Nvidia Stock Will Trade at This Price by the End of 2027 / Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout / Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note",
       "recommendation": {
         "symbol": "NVDA",
         "period": "2026-12-01",
@@ -47,40 +47,40 @@
       }
     },
     "INTC": {
-      "price": 56.57,
-      "change_pct": -1.6174,
-      "prev_close": 57.5,
+      "price": 55.52,
+      "change_pct": -1.8561,
+      "prev_close": 56.57,
       "pe_ttm": null,
       "week52_high": 142.35,
-      "week52_low": 35.82,
-      "easy_explanation": "오늘 전일 대비 1.62% 내렸어요. 최근 1년 최저가~최고가 구간에서 19% 지점에 있어요.",
+      "week52_low": 36.82,
+      "easy_explanation": "오늘 전일 대비 1.86% 내렸어요. 최근 1년 최저가~최고가 구간에서 18% 지점에 있어요.",
       "news": [
         {
-          "headline": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
-          "summary": "Minutes from the Federal Reserve’s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027.",
+          "headline": "Intel (INTC) Stock Could Be Cheap Even With China Cash Flow Risk",
+          "summary": "Intel has delivered a strong share price run over the past year, yet a series of policy shocks and legal challenges now puts the focus squarely on one question for investors, whether the current valuation is properly backed by the cash the business can generate. Intel has returned 53.3% over the past 12 months, which puts real weight on whether that kind of re-rating is fully supported by the cash flows the company is expected to produce. Fresh export controls on advanced chips to China and...",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=e1b005e9f058aae1720fd0de3e1f14d597f39e49ebb9eb6efe5fe83996f59be7"
+          "url": "https://finnhub.io/api/news?id=a333c9c81a775d0b9cc7d0f6c6f81ab1c6667c4ed662d2121eb29853eda9b449"
         },
         {
-          "headline": "Intel Eyes New CPU Bet as It Looks to Strengthen Data Center Business",
-          "summary": "Intel Could Make Strategic Investment in Little-Known Chip Startup RosaicLabs",
+          "headline": "AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027",
+          "summary": "AMD is beating Intel where it counts, and it is the cheaper stock, too.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=3bcdc34f7254987ae711c7602a1196f958ff2bd7e4d7fb9cc8fabbc51daacded"
+          "url": "https://finnhub.io/api/news?id=febcdedbf951e514b50932aefb91a5a876861a678c5f6e155ac79cc096254137"
         },
         {
-          "headline": "Intel (INTC) Has Fallen 53% Since September. Did Billionaires Buy the Top?",
-          "summary": "Intel Corporation (NASDAQ:INTC) ranks sixth on our list of Billionaires Quietly Loaded Up on These 10 Stocks Before the Sell-Off. On the surface, the third quarter of 2026 painted a perfect picture of the market. The stocks saw near-record highs, and the spending on AI was still growing. Then the buzz started to go down. […]",
+          "headline": "Top Analyst Reports for Chevron, Palo Alto Networks & Intel",
+          "summary": "Chevron, Palo Alto Networks and Intel offer promising growth opportunities, backed by portfolio expansion, AI-driven demand and operational improvements.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=8b7b716fc54b85b348b5158c1a56034ae33107654d64e50ea443998c2651470a"
+          "url": "https://finnhub.io/api/news?id=ade20ed4f1172f02de0c084a59d1dbd4971058b9a28ad040d59c7f484c81c7b7"
         },
         {
-          "headline": "Missed Intel (INTC)'s Run? What Holders Had To Believe",
-          "summary": "If you had bought Intel on 29 December 2025 and simply left it alone, the outcome today looks very different from what the debate back then implied. Investors who held Intel over the past year are up 54.2%, including dividends. Early buyers were weighing an aggressive turnaround story against worries about organizational complexity, AI execution and modest analyst growth assumptions. The real question now is which of those original concerns still matters most for the next decision you face on...",
+          "headline": "Intel Stock: Analysts See 53% Upside, But Near-Term Challenges Warrant Caution",
+          "summary": "Despite Wall Street analysts projecting an upside of around 53%, investors should remain cautious given the near-term headwinds.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=14f24365126cb4fcf59c782321e8deaa13f7b108208408d2b21f540138331fa6"
+          "url": "https://finnhub.io/api/news?id=cba56205c001790c792fff3f1e902de3dd77de1f3adae88449c3fb7016c26f3b"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus / Intel Eyes New CPU Bet as It Looks to Strengthen Data Center Business / Intel (INTC) Has Fallen 53% Since September. Did Billionaires Buy the Top? / Missed Intel (INTC)'s Run? What Holders Had To Believe",
+      "news_summary": "최근 뉴스 헤드라인: Intel (INTC) Stock Could Be Cheap Even With China Cash Flow Risk / AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027 / Top Analyst Reports for Chevron, Palo Alto Networks & Intel / Intel Stock: Analysts See 53% Upside, But Near-Term Challenges Warrant Caution",
       "recommendation": {
         "symbol": "INTC",
         "period": "2026-12-01",
