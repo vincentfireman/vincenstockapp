@@ -1,41 +1,41 @@
 {
-  "updated_at": "2027-01-01 01:47",
+  "updated_at": "2027-01-02 01:48",
   "stocks": {
     "NVDA": {
       "price": 134.85,
       "change_pct": -1.3317,
       "prev_close": 136.67,
-      "pe_ttm": 14.4972,
+      "pe_ttm": 14.3042,
       "week52_high": 243.37,
       "week52_low": 118.25,
-      "easy_explanation": "오늘 전일 대비 1.33% 내렸어요. PER은 14.5배로, 회사가 1년에 버는 돈의 14배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 13% 지점에 있어요.",
+      "easy_explanation": "오늘 전일 대비 1.33% 내렸어요. PER은 14.3배로, 회사가 1년에 버는 돈의 14배 가격에 거래되고 있어요. 최근 1년 최저가~최고가 구간에서 13% 지점에 있어요.",
       "news": [
         {
-          "headline": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
-          "summary": "Space Exploration Technologies is getting the chips it needs at a critical time in its AI data center infrastructure expansion.",
+          "headline": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
+          "summary": "Despite the Jensen Huang debacle and concerns over whether Nvidia violated export controls, Nvidia actually raised its forward guidance in November.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=6a58ff03d32a44b8ebc68b39aad06f0f003f05f522fed4a073ac86e6e1b9aa32"
+          "url": "https://finnhub.io/api/news?id=a8b1c680c5151e8455ee01b4db1e1bb3389ef7539a63ca66e81799a52cd02279"
         },
         {
-          "headline": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
-          "summary": "Nvidia could spring a big surprise in the New Year.",
+          "headline": "Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson",
+          "summary": "Key TakeawaysNvidia (NVDA) closed at $134. 85 on December 31.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=1bc0c4ba0a77ebd6f87cd70577670d046bbbd8c554cbce06e6dd522eaa801e9d"
+          "url": "https://finnhub.io/api/news?id=ac3a6d49ec3d7edb5b20058fefd7d20a0d2f00b97ade580d4b1e4071cd7dd560"
         },
         {
-          "headline": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
-          "summary": "Today, Dec. 31, 2026, Nvidia shares slid as investors weighed semiconductor chip export-compliance scrutiny.",
+          "headline": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+          "summary": "Quick Read Some AI cloud customers are beginning to explore alternatives to Nvidia GPUs, according to Axe Compute CEO Chris Miglino, who said the company started hearing requests for other chips in the second half of 2026. AMD is gaining...",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=ff72043794762ca1ad8e43805f302bd917eac7c19bd5cad44e2dab291d6e0ca6"
+          "url": "https://finnhub.io/api/news?id=35359f9565ff2893f82eb014eecfd861d6c58b8009fef927a26f7903cdbe304c"
         },
         {
-          "headline": "Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note",
-          "summary": "Nvidia (NVDA) reached $134.92 at the closing of the latest trading day, reflecting a -1.28% change compared to its last close.",
+          "headline": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
+          "summary": "Key TakeawaysBryn Talkington says Broadcom, Micron and Nvidia should do very well in 2027 because that’s where the market’s earnings growth is. Analysts expect Micron’s EPS to more than double in fiscal 2027, and Nvidia’s and Broadcom’s to rise about 70%.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=eb1f29aff3c01f2396325e2a4912af0aae2f7b1d1182fc80cfeedfa1fc2855a3"
+          "url": "https://finnhub.io/api/news?id=3fd599fbbbbab7554d6a4ede62c389f40e48f31a6fff760c729b40f0bad0583a"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock? / Prediction: Nvidia Stock Will Trade at This Price by the End of 2027 / Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout / Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note",
+      "news_summary": "최근 뉴스 헤드라인: Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027 / Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson / EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says / Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
       "recommendation": {
         "symbol": "NVDA",
         "period": "2026-12-01",
@@ -52,35 +52,35 @@
       "prev_close": 56.57,
       "pe_ttm": null,
       "week52_high": 142.35,
-      "week52_low": 36.82,
+      "week52_low": 36.87,
       "easy_explanation": "오늘 전일 대비 1.86% 내렸어요. 최근 1년 최저가~최고가 구간에서 18% 지점에 있어요.",
       "news": [
+        {
+          "headline": "Intel Is Down 61% From Its June High. What Will It Take to Get Back to $140?",
+          "summary": "Key TakeawaysIntel has fallen 61% from its June 22 high. Its worst day came on Oct.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=408d4c9f87fbc332971f42d0c672b5b8b8a820c10627703fa56289a5f072a422"
+        },
+        {
+          "headline": "Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML",
+          "summary": "When Intel's boss said the next chip node is getting painfully costly, one investor heard a buy signal for a different company entirely. Three receipts explain why he skips NVIDIA, Intel, and TSMC, and which risk still keeps him cautious.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=00217aa3ed891f9ec0e08236c1752e54f9bf7f254a2b198505db9768a81448d8"
+        },
+        {
+          "headline": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
+          "summary": "Interestingly, the faster-growing of these two chipmakers also looks less expensive based on next year's expected earnings.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=7cc87ba5694d61a10d511183307db62a508810dfc18faa9ffb281ba99ec974d3"
+        },
         {
           "headline": "Intel (INTC) Stock Could Be Cheap Even With China Cash Flow Risk",
           "summary": "Intel has delivered a strong share price run over the past year, yet a series of policy shocks and legal challenges now puts the focus squarely on one question for investors, whether the current valuation is properly backed by the cash the business can generate. Intel has returned 53.3% over the past 12 months, which puts real weight on whether that kind of re-rating is fully supported by the cash flows the company is expected to produce. Fresh export controls on advanced chips to China and...",
           "source": "Yahoo",
           "url": "https://finnhub.io/api/news?id=a333c9c81a775d0b9cc7d0f6c6f81ab1c6667c4ed662d2121eb29853eda9b449"
-        },
-        {
-          "headline": "AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027",
-          "summary": "AMD is beating Intel where it counts, and it is the cheaper stock, too.",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=febcdedbf951e514b50932aefb91a5a876861a678c5f6e155ac79cc096254137"
-        },
-        {
-          "headline": "Top Analyst Reports for Chevron, Palo Alto Networks & Intel",
-          "summary": "Chevron, Palo Alto Networks and Intel offer promising growth opportunities, backed by portfolio expansion, AI-driven demand and operational improvements.",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=ade20ed4f1172f02de0c084a59d1dbd4971058b9a28ad040d59c7f484c81c7b7"
-        },
-        {
-          "headline": "Intel Stock: Analysts See 53% Upside, But Near-Term Challenges Warrant Caution",
-          "summary": "Despite Wall Street analysts projecting an upside of around 53%, investors should remain cautious given the near-term headwinds.",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=cba56205c001790c792fff3f1e902de3dd77de1f3adae88449c3fb7016c26f3b"
         }
       ],
-      "news_summary": "최근 뉴스 헤드라인: Intel (INTC) Stock Could Be Cheap Even With China Cash Flow Risk / AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027 / Top Analyst Reports for Chevron, Palo Alto Networks & Intel / Intel Stock: Analysts See 53% Upside, But Near-Term Challenges Warrant Caution",
+      "news_summary": "최근 뉴스 헤드라인: Intel Is Down 61% From Its June High. What Will It Take to Get Back to $140? / Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML / Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price. / Intel (INTC) Stock Could Be Cheap Even With China Cash Flow Risk",
       "recommendation": {
         "symbol": "INTC",
         "period": "2026-12-01",
